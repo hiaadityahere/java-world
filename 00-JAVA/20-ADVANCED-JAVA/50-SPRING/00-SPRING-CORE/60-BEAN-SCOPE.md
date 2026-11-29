@@ -1,0 +1,12 @@
+# Scope of a Bean
+Scope of a bean means the lifecycle and visibility of a bean managed by the Spring IoC Container.
+
+To define the scope of a bean, we have `@Scope` annotation.
+
+## @Scope
+**@Scope** is a class-level or method-level annotation which is used to tell the Spring IoC Container what scope or lifecycle an object should have, such as Singleton, Prototype, Request, or Session.
+
+By default @Scope of a bean is singleton.
+
+> Read 
+
