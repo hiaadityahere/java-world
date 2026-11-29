@@ -1,2 +1,2 @@
-- Singleton means one object per IOC Container.
+- Singleton scope means one object per IOC Container.
 - By default @Scope of a bean is singleton.
