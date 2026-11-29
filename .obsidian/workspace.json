@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 441.5,
-    "collapsed": true
+    "width": 313.5
   },
   "right": {
     "id": "da37fefebc188a99",
@@ -199,7 +198,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f9e1ad5ea8f0baef",
+  "active": "8bf0306927ff6ed0",
   "lastOpenFiles": [
     "00-JAVA/10-CORE-JAVA/30-COLLECTION-FRAMEWORK/00-INTRODUCTION.md",
     "00-JAVA/QUESTION-BANK/30-COLLECTION-FRAMEWORK.md",
