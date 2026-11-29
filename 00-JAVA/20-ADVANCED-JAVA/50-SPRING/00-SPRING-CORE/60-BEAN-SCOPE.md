@@ -10,4 +10,9 @@ By default @Scope of a bean is singleton.
 
 > Read here for [Singleton Design Pattern](../../../10-CORE-JAVA/25-SINGLETON-DESIGN-PATTERN/00-SINGLETON-INTRODUCTION.md).
 
-In the Spring We can define a bean 
+## Types of Bean Scope
+1. Singleton
+2. Prototype
+3. Session
+4. Application
+5. WebSocket

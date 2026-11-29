@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 441.5,
-    "collapsed": true
+    "width": 441.5
   },
   "right": {
     "id": "da37fefebc188a99",
@@ -199,8 +198,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f9e1ad5ea8f0baef",
+  "active": "8bf0306927ff6ed0",
   "lastOpenFiles": [
+    "00-JAVA/20-ADVANCED-JAVA/50-SPRING/00-SPRING-CORE/Untitled",
     "00-JAVA/10-CORE-JAVA/25-SINGLETON-DESIGN-PATTERN/00-SINGLETON-INTRODUCTION.md",
     "00-JAVA/20-ADVANCED-JAVA/50-SPRING/00-SPRING-CORE/60-BEAN-SCOPE.md",
     "00-JAVA/10-CORE-JAVA/25-SINGLETON-DESIGN-PATTERN.md",
@@ -231,7 +231,6 @@
     "00-JAVA/10-CORE-JAVA/50-MULTITHREADING/140-INTERRUPTION-IN-A-THREAD.md",
     "00-JAVA/10-CORE-JAVA/50-MULTITHREADING/130-SLEEP-METHOD.md",
     "00-JAVA/10-CORE-JAVA/50-MULTITHREADING/80-GETTING-AND-SETTING-NAME-OF-THREAD.md",
-    "00-JAVA/10-CORE-JAVA/50-MULTITHREADING/60-RECOMMENDED-WAY-OF-CREATING-THREAD.md",
     "00-JAVA/QUESTION-BANK/110-SPRING-FRAMEWORK",
     "00-JAVA/QUESTION-BANK/images/race-condition.drawio.svg",
     "00-JAVA/QUESTION-BANK/images/full-thread-lifecycle.drawio.svg",
