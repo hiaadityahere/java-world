@@ -8,5 +8,7 @@ To define the scope of a bean, we have `@Scope` annotation.
 
 By default @Scope of a bean is singleton.
 
-> Read 
+> Read here for [Singleton Design Pattern](00-JAVA/10-CORE-JAVA/25-SINGLETON-DESIGN-PATTERN).
+
+
 
