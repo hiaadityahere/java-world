@@ -1,5 +1,7 @@
 # Interface
-> An **Interface** is like a **blueprint** that defines what a class should do but not how it should do it.
+> An interface in Java is a blueprint that defines a contract which the implementing class must follow.
+>
+>It contains a collection of method declarations that specify what functionalities a class must provide. The implementing classes are responsible for providing their own implementations for these methods according to their requirements.
 ## Syntax
 ```java
 public interface IInterfaceName {
