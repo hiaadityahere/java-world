@@ -1,5 +1,5 @@
 # Q1 What is Fail Fast?
-In Java, Iterators are used to iterate over the collection objects. While iterating, if we are trying to do some structural modification (adding or removing elements) on a collection object, then immediately we will get `ConcurrentModificationException`. 
+In Java, Iterators are used to iterate over the collection objects. While iterating, if we are trying to perform some structural modification (adding or removing elements) on a collection object, then immediately we will get `ConcurrentModificationException`. 
 This scenario is called as Fail-Fast.
 # Q2 How Fail Fast Iterator works ?
 - To know whether the collection is structurally modified or not, fail-fast iterators use an internal variable called __modCount__ which increments each time when a collection is modified.
