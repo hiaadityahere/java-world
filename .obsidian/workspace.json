@@ -14,7 +14,7 @@
               "type": "markdown",
               "state": {
                 "file": "00-JAVA/QUESTION-BANK/100-ANNOTATIONS.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -183,7 +183,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -197,7 +198,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8bf0306927ff6ed0",
+  "active": "f9e1ad5ea8f0baef",
   "lastOpenFiles": [
     "00-JAVA/20-ADVANCED-JAVA/50-SPRING/10-SPRING-WEB-MVC/10-FRONT-CONTROLLER.md",
     "00-JAVA/20-ADVANCED-JAVA/50-SPRING/10-SPRING-WEB-MVC/00-FRONT-CONTROLLER.md",
