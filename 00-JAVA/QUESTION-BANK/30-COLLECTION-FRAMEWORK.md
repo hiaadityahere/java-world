@@ -109,16 +109,20 @@
 		- `Stack`
 		- `PriorityQueue`
 
-59. What is the difference between fail-fast and fail-safe iterators?
-60. Can you give examples of fail-fast and fail-safe collection classes and explain how each works?
-61. What happens if you modify a collection while iterating over it?
-62. How does `modCount` help detect concurrent modification?
-63. How do you safely remove elements while iterating (`Iterator.remove()`, `removeIf`)?
-64. What is the difference between `iterator.remove()` and `list.remove()`?
-65. What is the difference between `Iterator` and `ListIterator`?
-66. Why is there a `ListIterator` but no `SetIterator` or `MapIterator`?
-67. What is the difference between `Enumeration` and `Iterator`?
-68. What is the difference between `Iterator` and `Spliterator`?
+59. **What is Fail Safe?**
+
+	
+
+60. What is the difference between fail-fast and fail-safe iterators?
+61. Can you give examples of fail-fast and fail-safe collection classes and explain how each works?
+62. What happens if you modify a collection while iterating over it?
+63. How does `modCount` help detect concurrent modification?
+64. How do you safely remove elements while iterating (`Iterator.remove()`, `removeIf`)?
+65. What is the difference between `iterator.remove()` and `list.remove()`?
+66. What is the difference between `Iterator` and `ListIterator`?
+67. Why is there a `ListIterator` but no `SetIterator` or `MapIterator`?
+68. What is the difference between `Enumeration` and `Iterator`?
+69. What is the difference between `Iterator` and `Spliterator`?
 # Sorting and comparison
 68. What is the difference between `Comparable` and `Comparator`? When would you use `compareTo()` and when `compare()`?
 69. What is the difference between `equals()` and `compareTo()`/`compare()`?
