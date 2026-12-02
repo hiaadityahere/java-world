@@ -115,18 +115,17 @@
 
 60. **How Fail Safe Iterator works ?**
 
-	
+	- Fail Safe iterators make a copy of the internal collection object and iterates over the copied collection which is called as Snapshot. so if any structural modification happens then it affect on the copied collection, **not original collection**.
+	- **Example of Fail Safe Collection** - `ConcurrentHashMap`, `CopyOnWriteArrayList`.
+	- Since Fail Safe creates a copy, therefore it takes some extra memory.
 
-61. What is the difference between fail-fast and fail-safe iterators?
-62. Can you give examples of fail-fast and fail-safe collection classes and explain how each works?
-63. What happens if you modify a collection while iterating over it?
-64. How does `modCount` help detect concurrent modification?
-65. How do you safely remove elements while iterating (`Iterator.remove()`, `removeIf`)?
-66. What is the difference between `iterator.remove()` and `list.remove()`?
-67. What is the difference between `Iterator` and `ListIterator`?
-68. Why is there a `ListIterator` but no `SetIterator` or `MapIterator`?
-69. What is the difference between `Enumeration` and `Iterator`?
-70. What is the difference between `Iterator` and `Spliterator`?
+61. How does `modCount` help detect concurrent modification?
+62. How do you safely remove elements while iterating (`Iterator.remove()`, `removeIf`)?
+63. What is the difference between `iterator.remove()` and `list.remove()`?
+64. What is the difference between `Iterator` and `ListIterator`?
+65. Why is there a `ListIterator` but no `SetIterator` or `MapIterator`?
+66. What is the difference between `Enumeration` and `Iterator`?
+67. What is the difference between `Iterator` and `Spliterator`?
 # Sorting and comparison
 68. What is the difference between `Comparable` and `Comparator`? When would you use `compareTo()` and when `compare()`?
 69. What is the difference between `equals()` and `compareTo()`/`compare()`?
