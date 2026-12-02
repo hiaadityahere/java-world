@@ -6,5 +6,10 @@ Spring provides two annotations to resolve this `NoUniqueBeanDefinitionException
 Approach 1: Using `@Primary`
 Approach 2: Using `@Qualifier`
 
+@Qualifier is always used by caller
+
+If we want to give the facility to the caller in advanced then the person who is defining the bean will use @Primary
+
+if in the bean definition, primary as well as qualifier is used then qualifier will take the priority.
 
 Cyclic Dependency
