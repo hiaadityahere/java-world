@@ -119,13 +119,12 @@
 	- **Example of Fail Safe Collection** - `ConcurrentHashMap`, `CopyOnWriteArrayList`.
 	- Since Fail Safe creates a copy, therefore it takes some extra memory.
 
-61. How does `modCount` help detect concurrent modification?
-62. How do you safely remove elements while iterating (`Iterator.remove()`, `removeIf`)?
-63. What is the difference between `iterator.remove()` and `list.remove()`?
-64. What is the difference between `Iterator` and `ListIterator`?
-65. Why is there a `ListIterator` but no `SetIterator` or `MapIterator`?
-66. What is the difference between `Enumeration` and `Iterator`?
-67. What is the difference between `Iterator` and `Spliterator`?
+61. How do you safely remove elements while iterating (`Iterator.remove()`, `removeIf`)?
+62. What is the difference between `iterator.remove()` and `list.remove()`?
+63. What is the difference between `Iterator` and `ListIterator`?
+64. Why is there a `ListIterator` but no `SetIterator` or `MapIterator`?
+65. What is the difference between `Enumeration` and `Iterator`?
+66. What is the difference between `Iterator` and `Spliterator`?
 # Sorting and comparison
 68. What is the difference between `Comparable` and `Comparator`? When would you use `compareTo()` and when `compare()`?
 69. What is the difference between `equals()` and `compareTo()`/`compare()`?
