@@ -40,6 +40,7 @@
 26. You have an `Employee` class with `empId` and `empName`. If you insert two `Employee` objects into a TreeSet, what happens, and how do you fix it?
 # `Map`
 27. How does the `get()` method of a HashMap work?
+
 28. How does a HashMap work internally?
 
 	- When we add an object to a `HashMap`, the first operation is `HashMap` cal**culates the hash code** for this object.
