@@ -82,17 +82,28 @@
 55. Why is `Stack` discouraged, and what should you use instead (`ArrayDeque`)?
 56. What is a `BlockingQueue`? What is the difference between `ArrayBlockingQueue` and `LinkedBlockingQueue`?
 # Iterators: fail-fast and fail-safe
-57. What is a `ConcurrentModificationException`, and when is it thrown?
+57. **What is a `ConcurrentModificationException`, and when is it thrown?**
 
 	In Java, Iterators are used to iterate over the collection objects. While iterating, if we are trying to perform some structural modification (adding or removing elements) on a collection object, then immediately we will get `ConcurrentModificationException`. This scenario is called as **Fail-Fast**.
 
-58. How Fail Fast Iterator works ?
+58. **How Fail Fast Iterator works ?**
 
 	- To know whether the collection is structurally modified or not, fail-fast iterators use an internal variable called __modCount__ which increments each time when a collection is modified.
 	- When an iterator is created, it uses one another variable - called `expectedModCount`, which stores the current value of `modCount`. 
 	- Whenever the iterator performs certain operation, such as- `next()`,  it compares `expectedModCount` with `modCount`.
 	- If both values differ, it throws `ConcurrentModificationException`.
-	- 
+	- **Example of Fail-Fast Collections:**
+		- `ArrayList`
+		- `LinkedList`
+		- `HashSet`
+		- `LinkedHashSet`
+		- `TreeSet`
+		- `HashMap`
+		- `LinkedHashMap`
+		- `TreeMap`
+		- `Vector`
+		- `Stack`
+		- `PriorityQueue`
 
 59. What is the difference between fail-fast and fail-safe iterators?
 60. Can you give examples of fail-fast and fail-safe collection classes and explain how each works?
