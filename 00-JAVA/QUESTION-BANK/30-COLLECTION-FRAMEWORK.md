@@ -86,16 +86,24 @@
 
 	In Java, Iterators are used to iterate over the collection objects. While iterating, if we are trying to perform some structural modification (adding or removing elements) on a collection object, then immediately we will get `ConcurrentModificationException`. This scenario is called as **Fail-Fast**.
 
-58. What is the difference between fail-fast and fail-safe iterators?
-59. Can you give examples of fail-fast and fail-safe collection classes and explain how each works?
-60. What happens if you modify a collection while iterating over it?
-61. How does `modCount` help detect concurrent modification?
-62. How do you safely remove elements while iterating (`Iterator.remove()`, `removeIf`)?
-63. What is the difference between `iterator.remove()` and `list.remove()`?
-64. What is the difference between `Iterator` and `ListIterator`?
-65. Why is there a `ListIterator` but no `SetIterator` or `MapIterator`?
-66. What is the difference between `Enumeration` and `Iterator`?
-67. What is the difference between `Iterator` and `Spliterator`?
+58. How Fail Fast Iterator works ?
+
+	- To know whether the collection is structurally modified or not, fail-fast iterators use an internal variable called __modCount__ which increments each time when a collection is modified.
+	- When an iterator is created, it uses one another variable - called `expectedModCount`, which stores the current value of `modCount`. 
+	- Whenever the iterator performs certain operation, such as- `next()`,  it compares `expectedModCount` with `modCount`.
+	- If both values differ, it throws `ConcurrentModificationException`.
+	- 
+
+59. What is the difference between fail-fast and fail-safe iterators?
+60. Can you give examples of fail-fast and fail-safe collection classes and explain how each works?
+61. What happens if you modify a collection while iterating over it?
+62. How does `modCount` help detect concurrent modification?
+63. How do you safely remove elements while iterating (`Iterator.remove()`, `removeIf`)?
+64. What is the difference between `iterator.remove()` and `list.remove()`?
+65. What is the difference between `Iterator` and `ListIterator`?
+66. Why is there a `ListIterator` but no `SetIterator` or `MapIterator`?
+67. What is the difference between `Enumeration` and `Iterator`?
+68. What is the difference between `Iterator` and `Spliterator`?
 # Sorting and comparison
 68. What is the difference between `Comparable` and `Comparator`? When would you use `compareTo()` and when `compare()`?
 69. What is the difference between `equals()` and `compareTo()`/`compare()`?
