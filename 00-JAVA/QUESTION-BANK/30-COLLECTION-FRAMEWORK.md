@@ -83,6 +83,9 @@
 56. What is a `BlockingQueue`? What is the difference between `ArrayBlockingQueue` and `LinkedBlockingQueue`?
 # Iterators: fail-fast and fail-safe
 57. What is a `ConcurrentModificationException`, and when is it thrown?
+
+	In Java, Iterators are used to iterate over the collection objects. While iterating, if we are trying to perform some structural modification (adding or removing elements) on a collection object, then immediately we will get `ConcurrentModificationException`. This scenario is called as **Fail-Fast**.
+
 58. What is the difference between fail-fast and fail-safe iterators?
 59. Can you give examples of fail-fast and fail-safe collection classes and explain how each works?
 60. What happens if you modify a collection while iterating over it?
