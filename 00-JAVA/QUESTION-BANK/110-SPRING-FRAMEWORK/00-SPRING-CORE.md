@@ -80,8 +80,8 @@
 	- `ApplicationContext` uses eager loading for singleton beans by default.
 	
 		<mark>Advantage</mark>
-		-  Configuration problems (a wrong bean name, a missing dependency) are found at startup and not at runtime.
-		
+		-  Configuration problems (a wrong bean name, a missing dependency) are found at application startup and not at runtime.
+	
 		<mark>Disadvantage</mark>
 		- Application startup is slower.
 		- Memory consumption is higher (because all singleton beans are created even if some of them are never used).
