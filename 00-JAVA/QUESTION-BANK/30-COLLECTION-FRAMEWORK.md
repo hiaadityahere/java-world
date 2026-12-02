@@ -111,7 +111,9 @@
 
 59. **What is Fail Safe?**
 
-	
+	We know that, Iterators are used to iterate over the collection objects. while iterating, if we are trying to perform some structural modification (adding or removing elements) on a collection object and we can safely perform without getting `ConcurrentModificationException`, This scenario is called Fail-Safe.
+
+
 
 60. What is the difference between fail-fast and fail-safe iterators?
 61. Can you give examples of fail-fast and fail-safe collection classes and explain how each works?
