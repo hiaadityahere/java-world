@@ -113,18 +113,20 @@
 
 	We know that, Iterators are used to iterate over the collection objects. while iterating, if we are trying to perform some structural modification (adding or removing elements) on a collection object and we can safely perform without getting `ConcurrentModificationException`, This scenario is called Fail-Safe.
 
+60. **How Fail Safe Iterator works ?**
 
+	
 
-60. What is the difference between fail-fast and fail-safe iterators?
-61. Can you give examples of fail-fast and fail-safe collection classes and explain how each works?
-62. What happens if you modify a collection while iterating over it?
-63. How does `modCount` help detect concurrent modification?
-64. How do you safely remove elements while iterating (`Iterator.remove()`, `removeIf`)?
-65. What is the difference between `iterator.remove()` and `list.remove()`?
-66. What is the difference between `Iterator` and `ListIterator`?
-67. Why is there a `ListIterator` but no `SetIterator` or `MapIterator`?
-68. What is the difference between `Enumeration` and `Iterator`?
-69. What is the difference between `Iterator` and `Spliterator`?
+61. What is the difference between fail-fast and fail-safe iterators?
+62. Can you give examples of fail-fast and fail-safe collection classes and explain how each works?
+63. What happens if you modify a collection while iterating over it?
+64. How does `modCount` help detect concurrent modification?
+65. How do you safely remove elements while iterating (`Iterator.remove()`, `removeIf`)?
+66. What is the difference between `iterator.remove()` and `list.remove()`?
+67. What is the difference between `Iterator` and `ListIterator`?
+68. Why is there a `ListIterator` but no `SetIterator` or `MapIterator`?
+69. What is the difference between `Enumeration` and `Iterator`?
+70. What is the difference between `Iterator` and `Spliterator`?
 # Sorting and comparison
 68. What is the difference between `Comparable` and `Comparator`? When would you use `compareTo()` and when `compare()`?
 69. What is the difference between `equals()` and `compareTo()`/`compare()`?
