@@ -47,6 +47,9 @@
 	- After generating the hash code, `HashMap` has its own internal `hash()` method which **spreads** this hash code further. it helps to find the exact bucket index where the object will be stored.
 	- Once the bucket is found, `HashMap` checks whether the bucket is e**mpty or some object is already present**.
 		- **Case 1 - if the bucket is empty :** The object will be stored in that bucket as a form of **`LinkedList` node**.
+		- **Case 2 - if the bucket is not empty: ** and it has one or more singly `LinkedList` node then `HashMap` iterates over all the nodes and uses **`equals()`** method to check whether the new object is meaningfully equals to the existing object or not.
+			- if at any node `equals()` method returns true means the new object is meaningfully equal to the existing one then `HashMap` will not add this object.
+			- if for all the nodes `equals()` method returns false means the new object is not meaningfully to any of the nodes then `HashMap` will add this object as a new node and linked to the last node. This scenario is called <mark>Hash-Collision</mark>.
 	
 29. How is the bucket index calculated from the hash code?
 30. Why is a HashMap’s capacity always a power of two?
