@@ -84,6 +84,10 @@
 # Iterators: fail-fast and fail-safe
 57. **What is a `ConcurrentModificationException`, and when is it thrown?**
 
+	(or)
+
+	**What is Fail Fast?**
+
 	In Java, Iterators are used to iterate over the collection objects. While iterating, if we are trying to perform some structural modification (adding or removing elements) on a collection object, then immediately we will get `ConcurrentModificationException`. This scenario is called as **Fail-Fast**.
 
 58. **How Fail Fast Iterator works ?**
