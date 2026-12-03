@@ -35,8 +35,7 @@
               "title": "50-PRIMARY-AND-QUALIFIER"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -214,10 +213,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "79de52525fae323a",
+  "active": "c5ef7f29854a9f93",
   "lastOpenFiles": [
-    "00-JAVA/QUESTION-BANK/110-SPRING-FRAMEWORK/00-SPRING-CORE.md",
     "00-JAVA/20-ADVANCED-JAVA/50-SPRING/00-SPRING-CORE/50-PRIMARY-AND-QUALIFIER.md",
+    "00-JAVA/QUESTION-BANK/110-SPRING-FRAMEWORK/00-SPRING-CORE.md",
     "00-JAVA/QUESTION-BANK/110-SPRING-FRAMEWORK/10-SPRING-WEB-MVC.md",
     "00-JAVA/QUESTION-BANK/30-COLLECTION-FRAMEWORK.md",
     "00-JAVA/10-CORE-JAVA/30-COLLECTION-FRAMEWORK/400-QUESTION-BANK.md",
