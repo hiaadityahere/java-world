@@ -6,6 +6,13 @@ Spring provides two annotations to resolve this `NoUniqueBeanDefinitionException
 Approach 1: Using `@Primary`
 Approach 2: Using `@Qualifier`
 
+
+## 1. `@Qualifier`
+- **@Qualifier** is a field-level, parameter-level or method-level annotation which is used to tell the Spring IoC Container that which specific bean should be injected when we have multiple beans of the same type.
+
+	means
+
+	**@Qualifier** is always used by caller.
 @Qualifier is always used by caller
 
 If we want to give the facility to the caller in advanced then the person who is defining the bean will use @Primary
