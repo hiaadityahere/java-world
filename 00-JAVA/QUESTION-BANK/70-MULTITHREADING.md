@@ -66,9 +66,9 @@
 10. Difference between Daemon Thread and User Thread in Java.
 
 
-| #   |     |
-| --- | --- |
-|     |     |
+| #   | Daemon Thread                                                                                                                           | User Thread (Non-Daemon Thread) |
+| --- | --------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- |
+| 1.  | The thread which is executing in the background to provide support for non-Daemon threads (user-Threads) are called **Daemon Threads**. | A User thread is used for perfo |
 
 
 11. Is it possible to change the daemon nature of the `[main]` thread in Java?
