@@ -74,7 +74,10 @@
 	2. By implementing `Runnable` interface
 	![define-a-thread](define-a-thread.drawio.svg)
 
-12. What are steps to create 
+12. Explain how to create a thread by extending the Thread class.
+
+	
+
 13. **Which is better for creating a thread: extending `Thread` or implementing `Runnable`?**
 	We can define a Thread in the following two ways:
 	1. By extending `Thread` class
@@ -86,7 +89,7 @@
 	But in the second approach, where we implement `Runnable` interface, we can extend any other class. Hence, we won't miss any inheritance benefit.
 
 	Because of above reason `implements Runnable` interface approach is **recommended** than extending `Thread` class.
-13. **What is the difference between `Runnable` and `Callable`?**
+14. **What is the difference between `Runnable` and `Callable`?**
 
 
 | #   | `Runnable`                                                             | `Callable`                                                                        |
