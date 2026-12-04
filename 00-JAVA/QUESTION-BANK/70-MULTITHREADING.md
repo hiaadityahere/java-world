@@ -66,10 +66,11 @@
 10. Difference between Daemon Thread and User Thread in Java.
 
 
-| #   | Daemon Thread                                                                                                                           | User Thread (Non-Daemon Thread)                                           |
-| --- | --------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| 1.  | The thread which is executing in the background to provide support for non-Daemon threads (user-Threads) are called **Daemon Threads**. | A User thread is used for performing application task and business logic. |
-| 2   | JVM terminates if daemon thread has half completed their execution.                                                                     |                                                                           |
+| #   | Daemon Thread                                                                                                                           | User Thread (Non-Daemon Thread)                                                 |
+| --- | --------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| 1.  | The thread which is executing in the background to provide support for non-Daemon threads (user-Threads) are called **Daemon Threads**. | A User thread is used for performing application task and business logic.       |
+| 2   | JVM terminates even if daemon thread has not completed their execution.                                                                 | JVM terminates only after all non-daemon threads have completed their execution |
+|     |                                                                                                                                         |                                                                                 |
 
 
 11. Is it possible to change the daemon nature of the `[main]` thread in Java?
