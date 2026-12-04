@@ -69,7 +69,7 @@
 | #   | Daemon Thread                                                                                                                           | User Thread (Non-Daemon Thread)                                           |
 | --- | --------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
 | 1.  | The thread which is executing in the background to provide support for non-Daemon threads (user-Threads) are called **Daemon Threads**. | A User thread is used for performing application task and business logic. |
-| 2   |                                                                                                                                         |                                                                           |
+| 2   | JVM terminates if daemon thread has half completed their execution.                                                                     |                                                                           |
 
 
 11. Is it possible to change the daemon nature of the `[main]` thread in Java?
