@@ -52,6 +52,7 @@
 8. **What happens when main thread finishes while other threads are still running?**
 
 	If the main thread finishes its execution while other threads are still running, the JVM does not terminate immediately. It waits for all remaining threads to complete their execution except Daemon Thread.
+
 9. **What is a daemon thread? Give a use case and explain what happens to it when all user threads finish.**
 
 	- The thread which is executing in the background to provide support for non-Daemon threads (user-Threads) are called **Daemon Threads**.  
