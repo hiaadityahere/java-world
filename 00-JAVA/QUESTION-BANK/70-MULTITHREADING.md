@@ -55,7 +55,7 @@
 9. **What is a daemon thread? Give a use case and explain what happens to it when all user threads finish.**
 
 	- The Thread which is executing in the background is called **Daemon Thread**. Example: Garbage Collector etc.
-	- The main objective of Daemon Thread is **to provide support for non-Daemon Threads** (main-Thread).
+	- The main objective of Daemon Thread is **to provide support for non-Daemon Threads** (user-Threads).
 	- When all user threads finish their execution, the JVM can shut down even if daemon threads are still running.
 
 10. **What is thread priority? Is it reliable across platforms?**
