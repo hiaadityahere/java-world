@@ -50,11 +50,7 @@
 	- It is the starting point of execution in a standard Java application.
 	- We can create additional threads from the main thread.
 
-8. **What happens when main thread finishes while other threads are still running?**
-
-	If the main thread finishes its execution while other threads are still running, the JVM does not terminate immediately. It waits for all remaining threads to complete their execution except Daemon Thread.
-
-9. **What is a daemon thread?
+8. . **What is a daemon thread?
 
 	- The thread which is executing in the background to provide support for non-Daemon threads (user-Threads) are called **Daemon Threads**.  
 	- Example - Garbage Collector : JVM uses GC to destroy the unreachable objects and reclaim the memory.
@@ -63,7 +59,7 @@
 		- If a parent thread is not daemon, then the child thread is also not daemon.
 	- JVM terminates after all non-daemon threads have completed their execution. but it never waits for daemon threads to complete their execution.
 
-10. Difference between Daemon Thread and User Thread in Java.
+9. Difference between Daemon Thread and User Thread in Java.
 
 | #   | Daemon Thread                                                                                                                           | User Thread (Non-Daemon Thread)                                                 |
 | --- | --------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
