@@ -34,8 +34,19 @@
               "icon": "lucide-file",
               "title": "220-DAEMON-THREADS"
             }
+          },
+          {
+            "id": "235634333ca3939d",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -198,7 +209,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -212,10 +224,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c5ef7f29854a9f93",
+  "active": "235634333ca3939d",
   "lastOpenFiles": [
-    "00-JAVA/10-CORE-JAVA/50-MULTITHREADING/220-DAEMON-THREADS.md",
     "00-JAVA/QUESTION-BANK/70-MULTITHREADING.md",
+    "00-JAVA/10-CORE-JAVA/50-MULTITHREADING/220-DAEMON-THREADS.md",
     "00-JAVA/10-CORE-JAVA/50-MULTITHREADING/MCQS.md",
     "00-JAVA/10-CORE-JAVA/50-MULTITHREADING/40-DEFINE-THREAD-BY-EXTENDING-THREAD-CLASS.md",
     "00-JAVA/10-CORE-JAVA/50-MULTITHREADING/30-THREAD.md",
