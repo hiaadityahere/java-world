@@ -1,5 +1,4 @@
 # Define a Thread By extending `Thread` class
-Creating our own Thread by extending **`Thread`** class:
 1. Create a class that extends the `Thread` class.
 2. Override the `run()` method of the `Thread` class.
 3. Inside the **`run()`** method, write the task/code that the thread should execute.

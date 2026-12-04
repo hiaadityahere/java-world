@@ -76,7 +76,11 @@
 
 12. Explain how to create a thread by extending the Thread class.
 
-	
+	1. Create a class that extends the `Thread` class.
+	2. Override the `run()` method of the `Thread` class.
+	3. Inside the **`run()`** method, write the task/code that the thread should execute.
+	4. Create an instance of the class that extends the `Thread` class.
+	5. Call the `start()` method on the Thread object to start a new thread.
 
 13. **Which is better for creating a thread: extending `Thread` or implementing `Runnable`?**
 	We can define a Thread in the following two ways:
