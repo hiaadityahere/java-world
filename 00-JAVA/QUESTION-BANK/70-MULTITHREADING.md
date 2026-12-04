@@ -74,7 +74,8 @@
 	2. By implementing `Runnable` interface
 	![define-a-thread](define-a-thread.drawio.svg)
 
-12. **Which is better for creating a thread: extending `Thread` or implementing `Runnable`?**
+12. What are steps to create 
+13. **Which is better for creating a thread: extending `Thread` or implementing `Runnable`?**
 	We can define a Thread in the following two ways:
 	1. By extending `Thread` class
 	2. By implementing `Runnable` interface
