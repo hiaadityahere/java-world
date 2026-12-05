@@ -125,7 +125,7 @@
 
 14. **Which way is better for creating a thread: extending `Thread` class or implementing `Runnable` interface?**
 	
-	We can define a Thread in the following two ways:
+	We can create a Thread in two ways:
 	1. By extending `Thread` class
 	2. By implementing `Runnable` interface
 
