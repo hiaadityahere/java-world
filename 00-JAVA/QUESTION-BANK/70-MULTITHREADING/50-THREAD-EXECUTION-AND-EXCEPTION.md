@@ -20,5 +20,8 @@
 	What is the purpose of `interrupt()` method ?
 
 	We can interrupt a running thread by using the `interrupt()` method. 
+	- The `interrupt()` method is used to send an interruption request to the target thread.
+	- The target thread can check its interruption status by using `isInterrupted()` method  and responds accordingly. The `interrupt()` method does not forcibly terminate the thread.
+	- If the target thread is in `WAITING` or `TIMED_WAITING` state then calling `interrupt()` method gives `InterruptedException`.
 
 5. 
