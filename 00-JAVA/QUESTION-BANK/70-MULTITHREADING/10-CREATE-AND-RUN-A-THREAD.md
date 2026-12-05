@@ -36,4 +36,5 @@
 
 	That's why By implementing `Runnable` interface approach is recommended over extending the `Thread` class.
 
-5. 
+5. What is the difference between the `Thread` class and the `Runnable` interface?
+6. 
