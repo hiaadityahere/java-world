@@ -88,4 +88,8 @@
 		1. If we override`start()` method without calling `super.start()` then the overridden method executes like a normal method and no new thread will be created.
 		2. If we override`start()` method and call `super.start()` then parent class `start()` method will executed then a new thread will be created which will invoke the `run()` method.
 
-13. 
+13. What happens if we don't override the `run()` method?
+
+	If we don't override the `run()` method of the `Thread` class, then the default implementation of the `run()` method gets executed 
+
+14. 
