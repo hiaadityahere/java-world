@@ -47,4 +47,11 @@
 
 	Yes, By using `Callable` or by using ExecutorService framework.
 
-7. 
+7. What is the difference between `start()` and `run()`?
+
+| #   | `start()` method           | `run()` method |
+| --- | -------------------------- | -------------- |
+| 1   | `start()` method is respon |                |
+
+
+8. 
