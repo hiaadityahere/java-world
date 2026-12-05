@@ -103,9 +103,9 @@
 		- 1 is Minimum Priority (`MIN_PRIORITY`)
 		- 5 is Normal Priority (`NORM_PRIORITY`)
 		- 10 is Maximum Priority(`MAX_PRIORITY`)
-	- The thread which has assigned as highest priority will get the chance first by the thread-scheduler, but it does not guarantee that the thread will execute first.
+	- The Thread Scheduler gives the preference for a thread with a higher priority but it does not guarantee that the thread will execute first.
 	- If two threads have the same priority then we cannot predict their exact execution order because it totally depends on the Thread-Scheduler.
-	- The default priority of the **main** thread is 5. but for all remaining threads, the default priority will be inheriting from parent to child.
+	- The default priority of the **main** thread is 5. For other threads, the default priority is inherited from their parent.
 
 ## 2. Creating and running threads
 
