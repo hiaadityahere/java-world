@@ -11,11 +11,6 @@
 | 5   | It cannot declare checked exceptions.                                  | It can declare checked exceptions.                                                |
 | 6   | It can be executed using the `Thread` class or `ExecutorService`.      | It is generally executed using `ExecutorService`.                                 |
 
-17. **What is the difference between `start()` and `run()` in terms of the call stack?**
-
-	When we call the `start()` method, JVM creates a new thread with its own separate stack which will be responsible to call `run()` method in its own stack.
-
-	Whereas, when we call `run()` method directly then it behaves like a normal method call and will execute in the current thread stack.
 ## 3. Thread life cycle and control
 
 17. **Explain the thread life cycle and what causes each state transition.**
