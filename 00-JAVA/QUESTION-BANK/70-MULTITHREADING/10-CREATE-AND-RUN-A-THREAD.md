@@ -83,6 +83,8 @@
 
 12. Can we override the `start()` method of the `Thread` class?
 
-	Yes, we can override the `start()` method of the** `Thread` class.
+	Yes, we can override the `start()` method of the `Thread` class.
+	- There are two scenario:
+		1. If we override`start()` without calling `super.start()` 
 
 13. 
