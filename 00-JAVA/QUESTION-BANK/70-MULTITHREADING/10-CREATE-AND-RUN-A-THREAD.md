@@ -75,6 +75,10 @@
 
 10. What happens if we call the `start()` method twice on the same Thread object?
 
+	or
+
+	Can we restart a thread after it has completed its execution?
+	
 	If we call the `start()` method twice on the same Thread object, JVM throws an `IllegalThreadStateException`.
 
 11. Can we call the `run()` method multiple times on the same Thread object?
