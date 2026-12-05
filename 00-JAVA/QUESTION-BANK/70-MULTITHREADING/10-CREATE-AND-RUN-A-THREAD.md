@@ -49,17 +49,21 @@
 
 7. What is the difference between `start()` and `run()`?
 
-| #   | `start()` method                                                                                                                                   | `run()` method                                                                                                                            |
-| --- | -------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| 1   | `start()` method is responsible for creating and starting a thread.                                                                                | `run()` method is responsible for defining the task which is to be executed.                                                              |
-| 2   | if we call the `start()` method on a thread object then it creates a new thread and the new thread invokes the `run()` method.                     | if we directly call `run()` method then `run()` method will be invoked like a normal method and will not create a new thread.             |
-| 3   | on a same Thread object, we cannot call `start()` method more than one time and if we try to do so then we will get `IllegalThreadStateException`. | on a same Thread object, we can call `run()` method multiple times because invoking `run()` method is considered as a normal method call. |
-|     |                                                                                                                                                    |                                                                                                                                           |
+| #   | `start()` method                                                                                                                                                                                                                                                                                                                                              | `run()` method                                                                                                                            |
+| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | `start()` method is responsible for creating and starting a thread.                                                                                                                                                                                                                                                                                           | `run()` method is responsible for defining the task which is to be executed.                                                              |
+| 2   | if we call the `start()` method on a thread object then:<br><br>1.1. JVM creates a new thread.<br>		2. The newly created thread is scheduled for execution by the Thread Scheduler.<br>		3. When this thread gets the CPU time, it invokes the `run()` method.<br>		4. Once the `run()` method is completed its execution, the new thread will be terminated. | if we directly call `run()` method then `run()` method will be invoked like a normal method and will not create a new thread.             |
+| 3   | on a same Thread object, we cannot call `start()` method more than one time and if we try to do so then we will get `IllegalThreadStateException`.                                                                                                                                                                                                            | on a same Thread object, we can call `run()` method multiple times because invoking `run()` method is considered as a normal method call. |
+|     |                                                                                                                                                                                                                                                                                                                                                               |                                                                                                                                           |
 
 8. Can we call the `run()` method directly without calling `start()`?
 
 	- if we directly call `run()` method then `run()` method will be invoked like a normal method and will not create a new thread.
-	- But if we call the `start()` method on a thread object then it creates a new thread and the new thread invokes the `run()` method.
+	- But if we call the `start()` method on a thread object then:
+		1. JVM creates a new thread.
+		2. The newly created thread is scheduled for execution by the Thread Scheduler.
+		3. When this thread gets the CPU time, it invokes the `run()` method.
+		4. Once the `run()` method is completed its execution, the new thread will be terminated.
 
 9. What happens internally when we call the `start()` method on a thread object?
 
@@ -67,6 +71,6 @@
 	1. JVM creates a new thread.
 	2. The newly created thread is scheduled for execution by the Thread Scheduler.
 	3. When this thread gets the CPU time, it invokes the `run()` method.
-	4. Once the `run()` method is completed its execution, the new thread will be terminates.
+	4. Once the `run()` method is completed its execution, the new thread will be terminated.
 
 10. 
