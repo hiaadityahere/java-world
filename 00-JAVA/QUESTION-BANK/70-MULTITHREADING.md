@@ -103,8 +103,8 @@
 		- 5 is **Normal Priority**
 		- 10 is **Max Priority**.
 	- The thread which is having highest priority will get the chance first.
-	- If two threads having same priority then we can't expect the exact execution order. it depends on Thread-Scheduler.
-	- The default priority only for the **main** thread is 5. but for all remaining threads, the default priority will be inheriting from parent to child.
+	- If two threads having same priority then we can't expect the exact execution order because it depends on Thread-Scheduler.
+	- The default priority of the **main** thread is 5. but for all remaining threads, the default priority will be inheriting from parent to child.
 
 ## 2. Creating and running threads
 
