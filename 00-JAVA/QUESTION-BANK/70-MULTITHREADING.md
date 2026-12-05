@@ -107,6 +107,9 @@
 	- If two threads have the same priority then we cannot predict their exact execution order because it totally depends on the Thread-Scheduler.
 	- The default priority of the **main** thread is 5. For other threads, the default priority is inherited from their parent.
 
+	**Is thread priority reliable across platforms?**
+
+	No, Thread priority is not reliable across platforms
 ## 2. Creating and running threads
 
 11. **How do you create your own thread?**
