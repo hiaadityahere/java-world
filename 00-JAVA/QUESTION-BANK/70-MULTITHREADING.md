@@ -106,7 +106,7 @@
 	2. By implementing `Runnable` interface
 	![define-a-thread](define-a-thread.drawio.svg)
 
-12. Explain how to create a thread by extending the Thread class.
+12. **Explain how to create a thread by extending the Thread class.**
 
 	1. Create a class that extends the `Thread` class.
 	2. Override the `run()` method of the `Thread` class.
@@ -114,9 +114,14 @@
 	4. Create an instance of the class that extends the `Thread` class.
 	5. Call the `start()` method on the Thread object to start a new thread.
 
-13. Explain how to create a thread by implementing the Thread class.
+13. **Explain how to create a thread by implementing the Runnable interface.**
 
-
+	1. Create a class that implements the `Runnable` interface.
+	2. override the `run()` method of the `Runnable` interface.
+	3. Inside the run() method, write the task/code that the thread will execute.
+	4. Create an instance of the class that implemented `Runnable` interface.
+	5. Pass the **Runnable** object to the **Thread** class constructor.
+	6. Call the start() method on the Thread object to start a new thread.
 
 14. **Which is better for creating a thread: extending `Thread` or implementing `Runnable`?**
 	We can define a Thread in the following two ways:
