@@ -123,10 +123,12 @@
 	5. Pass the **Runnable** object to the **Thread** class constructor.
 	6. Call the start() method on the Thread object to start a new thread.
 
-14. **Which is better for creating a thread: extending `Thread` or implementing `Runnable`?**
+14. **Which way is better for creating a thread: extending `Thread` class or implementing `Runnable` interface?**
+	
 	We can define a Thread in the following two ways:
 	1. By extending `Thread` class
 	2. By implementing `Runnable` interface
+	
 	From this two way of defining a thread, the `implements Runnable` approach is recommended.
 
 	In the first appraoch, our class always extend `Thread` class, so there is no chance of extending any other class. Hence, we are missing **inheritance benefit**.
@@ -134,6 +136,7 @@
 	But in the second approach, where we implement `Runnable` interface, we can extend any other class. Hence, we won't miss any inheritance benefit.
 
 	Because of above reason `implements Runnable` interface approach is **recommended** than extending `Thread` class.
+
 15. **What is the difference between `Runnable` and `Callable`?**
 
 
