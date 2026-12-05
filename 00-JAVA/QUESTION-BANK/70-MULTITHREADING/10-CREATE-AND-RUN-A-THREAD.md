@@ -66,6 +66,7 @@
 	when we call the `start()` method on a thread object then:
 	1. JVM creates a new thread.
 	2. The newly created thread is scheduled for execution by the Thread Scheduler.
-	3. When the 
+	3. When this thread gets the CPU time, it invokes the `run()` method.
+	4. Once the `run()` method is completed its execution, the new thread will be terminates.
 
 10. 
