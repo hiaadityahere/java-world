@@ -1,24 +1,5 @@
 
 
-20. **Which way is better for creating a thread: extending `Thread` class or implementing `Runnable` interface?**
-	
-	We can create a Thread in two ways:
-	1. By extending `Thread` class
-	2. By implementing `Runnable` interface
-
-	In the first approach where we create a thread by extending the `Thread` class. 
-	
-	We know that Java does not support multiple inheritance. therefore, if a class extends the `Thread` class then there is no chance that it will extend any other class as well.
-	and as a result, we miss the inheritance benefit.
-
-	In the second approach where we create a thread by implementing the Runnable interface. 
-	
-	We know that a class implements an interface and at the same time it extends other class as well.
-
-	in this approach, we don't miss the inheritance benefit. 
-
-That's why By implementing `Runnable` interface approach is recommended over extending the `Thread` class.
-
 15. **What is the difference between `Runnable` and `Callable`?**
 
 
