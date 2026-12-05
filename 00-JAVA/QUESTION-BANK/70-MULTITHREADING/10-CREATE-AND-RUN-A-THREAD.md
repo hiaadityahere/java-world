@@ -61,8 +61,11 @@
 	- if we directly call `run()` method then `run()` method will be invoked like a normal method and will not create a new thread.
 	- But if we call the `start()` method on a thread object then it creates a new thread and the new thread invokes the `run()` method.
 
-9. What happens internally when we call the `start()` method?
+9. What happens internally when we call the `start()` method on a thread object?
 
-
+	when we call the `start()` method on a thread object then:
+	1. JVM creates a new thread.
+	2. The newly created thread is scheduled for execution by the Thread Scheduler.
+	3. When the 
 
 10. 
