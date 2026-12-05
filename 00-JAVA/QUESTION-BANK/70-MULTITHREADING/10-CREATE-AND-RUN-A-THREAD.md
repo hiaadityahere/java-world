@@ -36,5 +36,11 @@
 
 	That's why By implementing `Runnable` interface approach is recommended over extending the `Thread` class.
 
-5. What is the difference between the `Thread` class and the `Runnable` interface?
+5. What is the difference between the `Thread` class and the `Runnable` interface?	
+
+| #   | `Thread` class                               | `Runnable` interface |
+| --- | -------------------------------------------- | -------------------- |
+| 1   | `Thread` is a class which is written inside  |                      |
+
+
 6. 
