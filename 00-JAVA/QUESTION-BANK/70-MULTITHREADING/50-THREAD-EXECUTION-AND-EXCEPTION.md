@@ -13,4 +13,12 @@
 
 	The recommended approach is by using a shared flag or interruption.
 
-4. 
+4. How can we interrupt a running thread? 
+
+	or
+
+	What is the purpose of `interrupt()` method ?
+
+	We can interrupt a running thread by using the `interrupt()` method. 
+
+5. 
