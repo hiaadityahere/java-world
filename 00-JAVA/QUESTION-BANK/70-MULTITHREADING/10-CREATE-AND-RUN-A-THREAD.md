@@ -45,6 +45,6 @@
 
 6. Can we create a thread without extending the `Thread` class or implementing the `Runnable` interface?
 
-	Yes, By using `Callable` 
+	Yes, By using `Callable` or by using ExecutorService framework.
 
 7. 
