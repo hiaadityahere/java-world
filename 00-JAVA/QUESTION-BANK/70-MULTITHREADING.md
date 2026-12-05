@@ -1,6 +1,3 @@
-## 1. Threading basics
-
-
 
 
 15. **What is thread priority?**
