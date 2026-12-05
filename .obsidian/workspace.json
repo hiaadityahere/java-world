@@ -49,8 +49,7 @@
               "title": "10-CREATE-AND-RUN-A-THREAD"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -228,11 +227,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "5d3d2b06fcbf26a0",
+  "active": "c5ef7f29854a9f93",
   "lastOpenFiles": [
+    "00-JAVA/QUESTION-BANK/70-MULTITHREADING.md",
     "00-JAVA/QUESTION-BANK/40-THREAD-LIFECYCLE-AND-CONTROL.md",
     "00-JAVA/QUESTION-BANK/70-MULTITHREADING/10-CREATE-AND-RUN-A-THREAD.md",
-    "00-JAVA/QUESTION-BANK/70-MULTITHREADING.md",
     "00-JAVA/10-CORE-JAVA/50-MULTITHREADING/220-LOCK.md",
     "00-JAVA/QUESTION-BANK/70-MULTITHREADING/30-DAEMON-THREAD.md",
     "00-JAVA/QUESTION-BANK/70-MULTITHREADING/20-THREAD-PRIORITY.md",
