@@ -43,4 +43,8 @@
 | 1   | `Thread` is a class which is written inside `java.lang` package.                                                                                                                                                                                                                                                    | `Runnable` is a functional interface which is written inside `java.lang` package.                                                                                                                                                                    |
 | 2   | In this approach where we create a thread by extending the `Thread` class. <br><br>We know that Java does not support multiple inheritance. therefore, if a class extends the `Thread` class then there is no chance that it will extend any other class as well. and as a result, we miss the inheritance benefit. | In this approach where we create a thread by implementing the Runnable interface. <br><br>We know that a class implements an interface and at the same time it extends other class as well. and and a result, we don't miss the inheritance benefit. |
 
-6. 
+6. Can we create a thread without extending the `Thread` class or implementing the `Runnable` interface?
+
+	Yes, By using `Callable` 
+
+7. 
