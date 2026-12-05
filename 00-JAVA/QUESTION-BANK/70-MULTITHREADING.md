@@ -11,23 +11,6 @@
 | 5   | It cannot declare checked exceptions.                                  | It can declare checked exceptions.                                                |
 | 6   | It can be executed using the `Thread` class or `ExecutorService`.      | It is generally executed using `ExecutorService`.                                 |
 
-
-14. **Why don't we call `run()` directly when we want multithreading?**
-
-	We don't call the `run()` method directly because it behaves like a normal method call and executes in the current thread. 
-
-	If we want to achieve multithreading, we should call the `start()` method  which creates a new thread of execution and this thread will call `run()` method internally.
-
-15. **Why can't we call `start()` twice on a thread, and which exception is thrown?**
-
-	We cannot call the `start()` method twice on the same thread because a thread can be started only once during its lifecycle. 
-
-	Once we start a thread, it goes into its Thread lifecycle. and once it terminates, we can not start the same thread again. and if we try to start it again, we will get `IllegalThreadStateException`.
-16. **Can you create a thread using a lambda expression? Why does that work?**
-
-	Yes, we can create a thread using a lambda expression because the `Runnable` interface is a functional interface. It contains only one abstract method, which is `run()`.
-
-	Lambda Expression is responsible to give the implementation of that abstract method. and in this way, we don't need to implement the `Runnable` interface explicitly by creating a class.
 17. **What is the difference between `start()` and `run()` in terms of the call stack?**
 
 	When we call the `start()` method, JVM creates a new thread with its own separate stack which will be responsible to call `run()` method in its own stack.
