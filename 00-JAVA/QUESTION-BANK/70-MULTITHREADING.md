@@ -23,6 +23,7 @@
 
 
 4. **What is context switching, and why is it expensive?**
+
 	- Context switching is a mechanism in which the CPU switches its execution from one process to another process or one thread to another thread.
 	- Basically, when the CPU switches from one process to another, the operating system saves the current state of the running process, Then it loads the saved state of another process and resumes its execution.
 	- Context switching is expensive because whenever the CPU switches from one process or thread to another, it first CPU saves the current execution state and load the next execution state. During this time, the CPU is not performing actual application work.
@@ -39,7 +40,7 @@
 
 6. **What are the advantages and disadvantages of multithreading?**
 
-	<mark>Advantage:</mark>
+	Advantage:
 	- Better CPU Utilization
 	- Improved Performance
 	- Resource Sharing
@@ -52,9 +53,10 @@
 	- Difficulty in Debugging
 
 7. **What is the main thread in Java?**
-	When we run a java application, JVM creates and starts a main thread which is responsible for executing `main()` method.
-	- It is the starting point of execution in a standard Java application.
-	- We can create additional threads from the main thread.
+
+	- When we execute a java application, the JVM creates and starts a thread which is known as main thread. and the main thread is a non-Daemon thread by default.
+	- The main thread is responsible for executing the `main()` method which is considered as entry point for a standard Java application.
+	- inside the `main()` method, we can create and start any no. of threads.
 
 8. . **What is a daemon thread?
 
