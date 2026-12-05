@@ -2,7 +2,6 @@
 
 15. **What is the difference between `Runnable` and `Callable`?**
 
-
 | #   | `Runnable`                                                             | `Callable`                                                                        |
 | --- | ---------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
 | 1   | `Runnable` is a functional interface available in `java.lang` package. | `Callable` is a functional interface available in `java.util.concurrent` package. |
