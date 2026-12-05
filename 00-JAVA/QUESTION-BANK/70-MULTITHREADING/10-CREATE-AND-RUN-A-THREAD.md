@@ -38,10 +38,10 @@
 
 5. What is the difference between the `Thread` class and the `Runnable` interface?	
 
-| #   | `Thread` class                                                   | `Runnable` interface                                                              |
-| --- | ---------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-| 1   | `Thread` is a class which is written inside `java.lang` package. | `Runnable` is a functional interface which is written inside `java.lang` package. |
-| 2   |                                                                  |                                                                                   |
+| #   | `Thread` class                                                                                                                                                                                                                                                                                                        | `Runnable` interface                                                              |
+| --- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| 1   | `Thread` is a class which is written inside `java.lang` package.                                                                                                                                                                                                                                                      | `Runnable` is a functional interface which is written inside `java.lang` package. |
+| 2   | In this first approach where we create a thread by extending the `Thread` class. <br>We know that Java does not support multiple inheritance. therefore, if a class extends the `Thread` class then there is no chance that it will extend any other class as well. and as a result, we miss the inheritance benefit. |                                                                                   |
 
 
 6. 
