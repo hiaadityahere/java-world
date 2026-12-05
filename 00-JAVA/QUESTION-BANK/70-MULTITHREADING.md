@@ -96,7 +96,7 @@
 
 	No, we cannot change the daemon nature of a thread after starting it and if we try to do so then JVM will throw `IllegalThreadStateException`.
 
-15. **What is thread priority? Is it reliable across platforms?**
+15. **What is thread priority?**
 
 	- In Java, every thread has a priority, it can be either default priority or a customized priority which is assigned by a programmer.
 	- The valid range of thread-priority is **1-10**.
@@ -107,9 +107,9 @@
 	- If two threads have the same priority then we cannot predict their exact execution order because it totally depends on the Thread-Scheduler.
 	- The default priority of the **main** thread is 5. For other threads, the default priority is inherited from their parent.
 
-	**Is thread priority reliable across platforms?**
+16. **Is thread priority reliable across platforms?**
 
-	No, Thread priority is not reliable across platforms
+	No, Thread priority is not reliable across platforms because thread scheduling depends on the underlying operating system and JVM implementation. Therefore, we should not rely on thread priority to control the execution order of threads.
 ## 2. Creating and running threads
 
 11. **How do you create your own thread?**
