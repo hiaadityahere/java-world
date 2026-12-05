@@ -73,4 +73,8 @@
 	3. When this thread gets the CPU time, it invokes the `run()` method.
 	4. Once the `run()` method is completed its execution, the new thread will be terminated.
 
-10. 
+10. What happens if we call the `start()` method twice on the same Thread object?
+
+	
+
+11. 
