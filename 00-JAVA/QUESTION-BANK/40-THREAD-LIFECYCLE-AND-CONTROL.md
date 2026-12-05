@@ -31,6 +31,6 @@
 
 2. How can we check the current state of a thread?
 
-	
+	We can check the current state of a thread using the `getState()` method.
 
 3. 
