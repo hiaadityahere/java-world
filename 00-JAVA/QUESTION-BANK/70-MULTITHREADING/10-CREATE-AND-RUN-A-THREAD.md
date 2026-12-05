@@ -81,4 +81,8 @@
 
 	on a same Thread object, we can call `run()` method multiple times because invoking `run()` method is considered as a normal method call.
 
-12. 
+12. Can we override the `start()` method of the `Thread` class?
+
+	Yes, we can override the `start()` method of the** `Thread` class.
+
+13. 
