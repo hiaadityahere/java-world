@@ -28,11 +28,15 @@
 	- Context switching is expensive because whenever the CPU switches from one process or thread to another, it first CPU saves the current execution state and load the next execution state. During this time, the CPU is not performing actual application work.
 
 5. **What is the difference between concurrency and parallelism?**
-	Concurrency is where multiple tasks are executing during overlapping periods of time where they use single CPU core one after another.
-	Whereas Parallelism means multiple tasks are executing at the same time by using multiple CPU cores.
-	Example: 
-	- Concurrency can be achieve by Threads and ExecutorService Framework.
-	- Parallelism can be achieve by `parallelStream()` or a ForkJoinPool.
+
+	The mechanism in which multiple tasks make progress during overlapping periods of time is called **Concurrency**.
+	- In concurrency, tasks may execute by sharing a single core CPU through context switching.
+	- Concurrency can be achieved by Threads and ExecutorService Framework.
+
+	The mechanism in which multiple tasks are executed simultaneously using multiple CPU cores is called **Parallelism**.
+	- Multiple tasks execute at the same instant of time.
+	- Parallelism can be achieved using `parallelStream()` or a `ForkJoinPool`.
+
 6. **What are the advantages and disadvantages of multithreading?**
 
 	<mark>Advantage:</mark>
@@ -46,6 +50,7 @@
 	- Deadlock
 	- Synchronization Overhead
 	- Difficulty in Debugging
+
 7. **What is the main thread in Java?**
 	When we run a java application, JVM creates and starts a main thread which is responsible for executing `main()` method.
 	- It is the starting point of execution in a standard Java application.
