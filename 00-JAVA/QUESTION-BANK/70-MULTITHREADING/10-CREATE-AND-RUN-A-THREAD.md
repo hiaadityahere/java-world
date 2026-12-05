@@ -75,6 +75,10 @@
 
 10. What happens if we call the `start()` method twice on the same Thread object?
 
-	
+	If we call the `start()` method twice on the same Thread object, JVM throws an `IllegalThreadStateException`.
 
-11. 
+11. Can we call the `run()` method multiple times on the same Thread object?
+
+	on a same Thread object, we can call `run()` method multiple times because invoking `run()` method is considered as a normal method call.
+
+12. 
