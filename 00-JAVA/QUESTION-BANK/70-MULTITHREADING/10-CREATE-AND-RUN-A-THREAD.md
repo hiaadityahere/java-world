@@ -38,9 +38,10 @@
 
 5. What is the difference between the `Thread` class and the `Runnable` interface?	
 
-| #   | `Thread` class                               | `Runnable` interface |
-| --- | -------------------------------------------- | -------------------- |
-| 1   | `Thread` is a class which is written inside  |                      |
+| #   | `Thread` class                                                   | `Runnable` interface                                                              |
+| --- | ---------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| 1   | `Thread` is a class which is written inside `java.lang` package. | `Runnable` is a functional interface which is written inside `java.lang` package. |
+| 2   |                                                                  |                                                                                   |
 
 
 6. 
