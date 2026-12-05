@@ -49,10 +49,10 @@
 
 7. What is the difference between `start()` and `run()`?
 
-| #   | `start()` method                                                                         | `run()` method                                                               |
-| --- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| 1   | `start()` method is responsible for creating and starting a thread.                      | `run()` method is responsible for defining the task which is to be executed. |
-| 2   | `start()` method internally invokes the `run()` method to create and start a new thread. |                                                                              |
+| #   | `start()` method                                                                                                        | `run()` method                                                               |
+| --- | ----------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| 1   | `start()` method is responsible for creating and starting a thread.                                                     | `run()` method is responsible for defining the task which is to be executed. |
+| 2   | if we call `start()` method on a thread then it internally invokes the `run()` method to create and start a new thread. | if we directly call `run()` method then it will not                          |
 
 
 8. 
