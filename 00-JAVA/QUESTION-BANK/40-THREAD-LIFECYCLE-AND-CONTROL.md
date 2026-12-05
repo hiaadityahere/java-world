@@ -33,4 +33,8 @@
 
 	We can check the current state of a thread using the `getState()` method.
 
-3. 
+3. How do you make the main thread wait until another thread completes its execution?
+
+	using the `join()` method.
+
+4. 
