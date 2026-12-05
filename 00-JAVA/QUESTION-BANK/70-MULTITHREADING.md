@@ -131,7 +131,7 @@
 
 	From this two way of defining a thread, the `implements Runnable` approach is recommended.
 
-	In the first appraoch, our class always extend `Thread` class, so there is no chance of extending any other class. Hence, we are missing **inheritance benefit**.
+	In the first approach, our class always extend `Thread` class, so there is no chance of extending any other class. Hence, we are missing **inheritance benefit**.
 
 	But in the second approach, where we implement `Runnable` interface, we can extend any other class. Hence, we won't miss any inheritance benefit.
 
