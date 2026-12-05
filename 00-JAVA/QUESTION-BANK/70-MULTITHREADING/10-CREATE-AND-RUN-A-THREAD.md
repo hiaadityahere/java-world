@@ -53,7 +53,8 @@
 | --- | ----------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
 | 1   | `start()` method is responsible for creating and starting a thread.                                                     | `run()` method is responsible for defining the task which is to be executed.                                                  |
 | 2   | if we call `start()` method on a thread then it internally invokes the `run()` method to create and start a new thread. | if we directly call `run()` method then `run()` method will be invoked like a normal method and will not create a new thread. |
-| 3   |                                                                                                                         |                                                                                                                               |
+| 3   | on a same Thread object, we cannot call `start()` method more than one time and if we try to do so th                   |                                                                                                                               |
+|     |                                                                                                                         |                                                                                                                               |
 
 
 8. 
