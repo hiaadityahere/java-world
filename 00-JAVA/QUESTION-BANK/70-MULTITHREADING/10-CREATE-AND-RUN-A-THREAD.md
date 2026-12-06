@@ -3,7 +3,7 @@
 	We can define a Thread in the following two ways:
 	1. By extending `Thread` class
 	2. By implementing `Runnable` interface
-	![define-a-thread](define-a-thread.drawio.svg)
+	![define-a-thread](./images/define-a-thread.drawio.svg)
 
 2. **Explain how to create a thread by extending the Thread class.**
 
