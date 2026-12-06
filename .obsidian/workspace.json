@@ -211,8 +211,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -226,7 +225,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c5ef7f29854a9f93",
+  "active": "3b82857056536616",
   "lastOpenFiles": [
     "00-JAVA/10-CORE-JAVA/50-MULTITHREADING/images/define-a-thread.drawio.svg",
     "00-JAVA/QUESTION-BANK/70-MULTITHREADING/images/define-a-thread.drawio.svg",
