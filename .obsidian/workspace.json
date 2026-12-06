@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-JAVA/QUESTION-BANK/70-MULTITHREADING/30-DAEMON-THREAD.md",
+                "file": "00-JAVA/QUESTION-BANK/70-MULTITHREADING/50-THREAD-EXECUTION-AND-EXCEPTION.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "30-DAEMON-THREAD"
+              "title": "50-THREAD-EXECUTION-AND-EXCEPTION"
             }
           },
           {
@@ -111,7 +111,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 313.5
+    "width": 313.5,
+    "collapsed": true
   },
   "right": {
     "id": "da37fefebc188a99",
@@ -228,12 +229,12 @@
   },
   "active": "c5ef7f29854a9f93",
   "lastOpenFiles": [
+    "00-JAVA/QUESTION-BANK/70-MULTITHREADING/40-THREAD-LIFECYCLE-AND-CONTROL.md",
+    "00-JAVA/QUESTION-BANK/70-MULTITHREADING/30-DAEMON-THREAD.md",
     "00-JAVA/QUESTION-BANK/70-MULTITHREADING/20-THREAD-PRIORITY.md",
     "00-JAVA/QUESTION-BANK/70-MULTITHREADING/10-CREATE-AND-RUN-A-THREAD.md",
     "00-JAVA/QUESTION-BANK/70-MULTITHREADING/00-THREAD-BASICS.md",
-    "00-JAVA/QUESTION-BANK/70-MULTITHREADING/30-DAEMON-THREAD.md",
     "00-JAVA/QUESTION-BANK/70-MULTITHREADING/50-THREAD-EXECUTION-AND-EXCEPTION.md",
-    "00-JAVA/QUESTION-BANK/70-MULTITHREADING/40-THREAD-LIFECYCLE-AND-CONTROL.md",
     "00-JAVA/10-CORE-JAVA/50-MULTITHREADING/images/define-a-thread.drawio.svg",
     "00-JAVA/QUESTION-BANK/70-MULTITHREADING/images/define-a-thread.drawio.svg",
     "00-JAVA/QUESTION-BANK/70-MULTITHREADING/images",
