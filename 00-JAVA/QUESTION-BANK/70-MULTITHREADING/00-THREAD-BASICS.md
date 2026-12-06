@@ -1,5 +1,5 @@
 1. **What is a thread in Java?**
-	 - Within a process, <mark>a smallest unit of execution</mark> is called a **Thread**.
+	 - Within a process, a smallest unit of execution is called a **Thread**.
 	 - Within a process, Threads share process's memory space and system resources.
 	 - In Java, every program has at least one Thread: the **`main` thread**.
 2. **What is the difference between a process, a thread?**
