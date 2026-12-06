@@ -37,4 +37,3 @@
 
 	using the `join()` method.
 
-4. 

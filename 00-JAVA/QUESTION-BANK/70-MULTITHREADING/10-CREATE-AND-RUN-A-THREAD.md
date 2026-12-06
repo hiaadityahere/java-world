@@ -96,4 +96,3 @@
 
 	If we don't override the `run()` method of the `Thread` class, then the default implementation of the `run()` method gets executed and The default implementation of `run()` does not perform any task.
 
-14. 
