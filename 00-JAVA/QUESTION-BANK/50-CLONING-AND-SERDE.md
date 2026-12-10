@@ -39,4 +39,22 @@
 
 	In Java, **`transient`** is a keyword which is used to ignore an attribute (Instance variable) from being serializing an object.
 
-12. 
+12. **What happens to the `transient` field after deserialization?**
+
+	Since `transient` keyword is used to ignore an attribute (Instance variable) from being serializing an object therefore during deserialization `transient` fields get their default value.
+
+13. **Can we use `transient` with a method?**
+
+	No. `transient` is used with an attribute (Instance variable).
+
+14. **Can we use `transient` with a `static` variable?**
+
+	`transient` works only for object variables or we can say **Instance Variables**. Since static belongs to class and if we use static for a variable so it is not serialized along with the object.
+	
+	Therefore, there is no need to use `transient` with a static variable.
+
+15. **What happens if the class has a constructor during serialization, but we remove that constructor before deserialization? Will deserialization fail?**
+
+	
+
+16. 
