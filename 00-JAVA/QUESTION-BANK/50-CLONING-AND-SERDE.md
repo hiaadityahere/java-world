@@ -23,6 +23,20 @@
 
 9. **What happens if `serialVersionUID` does not match?**
 
-	
+	If the `serialVersionUID` of the serialized object and the current class are not matching, **deserialization fails** and we get an `InvalidClassException`.
 
-10. 
+10. **If deserialization fails because `serialVersionUID` doesn't match, what is the solution?**
+
+	deserialization fails because `serialVersionUID` doesn't match, this situation only occurs when developer does not write `serialVersionUID` explicitly in Serializable class before serialization.
+	
+	The solution is- Before serialization developer must **write** `serialVersionUID` in the Serializable class.
+	
+	Now JVM doesn't create it implicitly.
+	
+	If somebody modifies the fields of that class, instead of getting `InvalidClassException` JVM provides default values for that newly added fields.
+
+11. What is transient?
+
+	In Java, **`transient`** is a keyword which is used to ignore an attribute (Instance variable) from being serializing an object.
+
+12. 
