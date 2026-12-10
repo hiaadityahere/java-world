@@ -2,11 +2,11 @@
 2. Why do we need cloning?
 3. What is `serialVersionUID`, and where did you use it in your project?
 4. Is it mandatory to declare a fixed value for `serialVersionUID`? What happens if you don’t?
-5. What is Serialization?
+5. **What is Serialization?**
 
 	Serialization is a process of converting the state of an object into byte stream which can be saved into a file or stored in a DB or transmit over a network.
 
-6. What is Deserialization?
+6. **What is Deserialization?**
 
 	DeSerialization is a process of converting byte stream into a Java object. It is the a reverse process of Serialization.
 
@@ -35,7 +35,7 @@
 	
 	If somebody modifies the fields of that class, instead of getting `InvalidClassException` JVM provides default values for that newly added fields.
 
-11. What is transient?
+11. **What is transient?**
 
 	In Java, **`transient`** is a keyword which is used to ignore an attribute (Instance variable) from being serializing an object.
 
@@ -55,6 +55,10 @@
 
 15. **What happens if the class has a constructor during serialization, but we remove that constructor before deserialization? Will deserialization fail?**
 
+	constructor is not require during deserialization even if serialized class had the constructor.
+	Therefore, if the object was serialized successfully and later we remove the constructor of that class, deserialization can still work.
 	
+	**Why?**
+	Because during deserialization, Java **does not call the constructor of the Serializable class to recreate the object**. The object's serialized state is restored from the serialized data.
 
 16. 
