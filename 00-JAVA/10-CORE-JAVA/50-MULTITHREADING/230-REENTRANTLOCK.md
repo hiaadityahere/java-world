@@ -2,7 +2,7 @@
 - It is introduced in Java 1.5
 - It is the implementation class `Lock`(I) and it is direct child class of `Object`.
 - Reentrant means a thread can acquired same lock multiple times without any issue.
-- Internally ReentrantLock increment sThreads personal count whenever we call `lock()` method and decrement count value whenever Thread call `unlock()` method and Lock will be released whenever count reaches 0.
+- Internally `ReentrantLock` increments Threads personal count whenever we call `lock()` method and decrement count value whenever Thread call `unlock()` method and Lock will be released whenever count reaches 0.
 ## Constructors
 
 | #   | Constructor                                              | Explanation                                                                                                                                                                                                                                                                                                                                                               |
