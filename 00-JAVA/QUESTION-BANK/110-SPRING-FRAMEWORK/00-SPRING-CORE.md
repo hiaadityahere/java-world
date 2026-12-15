@@ -9,7 +9,7 @@
 	**Example:** A java application running on console.
 
 3. **What is Spring Framework?**
-	- Spring Framework is open Source __Enterprise Web Application Development__ framework which will help us to develop an application.
+	- Spring Framework is open Source **Enterprise Web Application Development** framework which will help us to develop an application.
 	- Spring Framework is Light Weight, means we add only only those dependencies which our project needs.
 
 4. **Why Spring Framework is considered as a light weight framework?**
