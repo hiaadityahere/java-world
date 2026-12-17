@@ -9,7 +9,19 @@
 	1. No Control over lock acquisition
 	2. No timeout
 	3. No fairness
+---
+	1. No Control Over Lock Acquisition
 
-	4. 
+	We know that - Whenever multiple threads try to execute a synchronized instance method on the same object, the thread scheduler decides which one thread gets the CPU time. the thread which successfully acquires that object's monitor lock will get the opportunity to execute that synchronized method while the other threads which are still attempting to acquire that same lock, will enter into BLOCKED state.
+
+But what if, instead of making these threads wait for the lock, we want to give them an opportunity to perform some other work until they acquire the lock?
+
+We don't get this flexibility with a synchronized block or synchronized method.
+
+in fact, with synchronized, we have no such methods to know that the monitor lock is available or not.
+
+But in `Lock` interface provides a method `tryLock()` which gives us this flexibility.
+
+	2. 
 
 4. 
