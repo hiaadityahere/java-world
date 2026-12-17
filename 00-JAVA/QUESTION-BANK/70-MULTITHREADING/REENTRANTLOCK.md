@@ -60,4 +60,4 @@
 
 	If we forget to call `unlock()`, means the lock is never released and as a result every other threads block forever.
 
-7. What 
+7. What are some of the important methods of 
