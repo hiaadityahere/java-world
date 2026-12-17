@@ -48,4 +48,8 @@
 
 	we will get `llegalMonitorStateException`.
 
-5. 
+5. **Why we should use try-finally  with `lock()` and `unlock()`?**
+
+	
+
+6. 
