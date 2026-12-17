@@ -50,6 +50,10 @@
 
 5. **Why we should use try-finally  with `lock()` and `unlock()`?**
 
-	
+	Suppose a thread acquires the lock and starts working on the critical section. while working, it encounters an exception. at the moment, it gets the exception which is not handled, the thread will be terminated and the `unlock()` method which is placed after the critical section will never execute.
+
+	Since this thread has terminated without releasing the lock, the other threads which were in the BLOCKED state will keep waiting and never get the chance to acquire that monitor lock.
+
+	To avoid this situation, we should use **try-with-finally** which ensures that no matter whether the currently executing thread encounter an exception or not, it will release the lock and allow other threads to acquire it.
 
 6. 
