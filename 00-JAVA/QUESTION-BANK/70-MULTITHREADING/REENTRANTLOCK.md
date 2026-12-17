@@ -6,22 +6,27 @@
 
 2. **What is the difference between synchronized and ReentrantLock?**
 
-	1. No Control over lock acquisition
+	1. No control over lock acquisition
+
+		We know that - Whenever multiple threads try to execute a synchronized instance method on the same object, the thread scheduler decides which one thread gets the CPU time. the thread which successfully acquires that object's monitor lock will get the opportunity to execute that synchronized method while the other threads which are still attempting to acquire that same lock, will enter into BLOCKED state.
+
+		But what if, instead of making these threads wait for the lock, we want to give them an opportunity to perform some other work until they acquire the lock?
+
+		We don't get this flexibility with a synchronized block or synchronized method.
+
+		in fact, with synchronized, we have no such methods to know that the monitor lock is available or not.
+
+		But in `Lock` interface provides a method `tryLock()` which gives us this flexibility.
+
 	2. No timeout
-	3. No fairness
----
-	1. No Control Over Lock Acquisition
+		
+		When we use a synchronized block, there is no way to tell how long a thread should wait to acquire the monitor lock.
 
-	We know that - Whenever multiple threads try to execute a synchronized instance method on the same object, the thread scheduler decides which one thread gets the CPU time. the thread which successfully acquires that object's monitor lock will get the opportunity to execute that synchronized method while the other threads which are still attempting to acquire that same lock, will enter into BLOCKED state.
+		means
 
-But what if, instead of making these threads wait for the lock, we want to give them an opportunity to perform some other work until they acquire the lock?
+		what if we want a thread to wait for only 2 seconds to acquire a lock? If it cannot acquire the lock within that time, it should perform some alternative operation.
 
-We don't get this flexibility with a synchronized block or synchronized method.
+		But, the `Lock` interface provides `tryLock(long time, TimeUnit unit)` method.
 
-in fact, with synchronized, we have no such methods to know that the monitor lock is available or not.
-
-But in `Lock` interface provides a method `tryLock()` which gives us this flexibility.
-
-	2. 
-
+		3. 
 4. 
