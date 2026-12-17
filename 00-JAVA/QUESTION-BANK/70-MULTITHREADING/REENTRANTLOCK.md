@@ -56,4 +56,9 @@
 
 	To avoid this situation, we should use **try-with-finally** which ensures that no matter whether the currently executing thread encounter an exception or not, it will release the lock and allow other threads to acquire it.
 
-6. 
+6. **What happens if we forget to call `unlock()`?**
+
+	If we forget to call `unlock()`, means the lock is never released and as a result every other threads block forever.
+
+7. 
+
