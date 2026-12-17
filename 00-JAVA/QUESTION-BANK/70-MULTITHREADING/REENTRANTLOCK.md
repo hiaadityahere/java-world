@@ -60,4 +60,47 @@
 
 	If we forget to call `unlock()`, means the lock is never released and as a result every other threads block forever.
 
-7. What are some of the important methods of 
+7. What are some of the important methods of `ReentrantLock` ?
+	- `lock()`
+	- `unlock()`
+	- `tryLock()`
+	- `tryLock(long timeout, TimeUnit unit)`
+	- `lockInterruptibly()`
+	- `isLocked()`
+	- `isHeldByCurrentThread()`
+	- `isFair()`
+	
+	1. `lock()`
+	
+		 `lock()` is used to acquire a lock before executing a critical section. it acquires the lock on a thread, if the lock is available.
+	
+	2. `unlock()`
+	
+		`unlock()` is used when we want to exit after working on critical section. it releases the lock held by the current thread and when the hold count becomes zero then other waiting threads can acquire the lock.
+	
+	3. `tryLock()`
+	
+		We know that - Whenever multiple threads try to execute a synchronized instance method on the same object, the thread scheduler decides which one thread gets the CPU time. the thread which successfully acquires that object's monitor lock will get the opportunity to execute that synchronized method while the other threads which are still attempting to acquire that same lock, will enter into BLOCKED state.
+	
+		So instead of living in BLOCKED state and doing nothing, the `tryLock()` method says if the lock is available then acquires it and do the assigned work and if the thread successfully acquires the lock then `tryLock()` method returns `true` otherwise `false`.
+	
+	4. `tryLock(long timeout, TimeUnit unit)`
+	
+		`tryLock(long timeout, TimeUnit unit)` is an overloaded method of `tryLock()` which waits for the lock for a given time period. if the thread successfully acquires the lock within the given time period then this method returns `true` otherwise `false`.
+	
+	5. `lockInterruptibly()`
+	
+		`lockInterruptibly()` is used when a thread wants to acquire a lock. If the lock is already acquired by another thread, it waits for the lock. However, if someone interrupts the waiting thread, it stops waiting and throws `InterruptedException`.
+	
+	6. `isLocked()`
+	
+		`isLocked()` method checks whether the lock is currently available or not. if the lock is available then it returns `true` otherwise `false`.
+	
+	7. `isHeldByCurrentThread()`
+	
+		`isHeldByCurrentThread()` method checks whether the lock is hold by the current thread or not. if it is held by the current thread then it returns `true` otherwise `false`.
+	
+	8. `isFair()`
+	
+		`isFair()` method checks whether fairness policy is enabled on the current `ReentrantLock` instance or not. if it is enabled then this method returns `true` otherwise `false`.
+	
