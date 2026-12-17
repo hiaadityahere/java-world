@@ -30,6 +30,10 @@
 
 	3. No fairness
 		 - The mechanism of acquiring a lock in the same order in which threads have been waiting for it, mainly known as **First-In, First-Out (FIFO)**, it is called **Fairness**.
-- This mechanism ensures that the thread which has been waiting for the longest time will get the first opportunity to acquire the lock when the lock will become available. 
-- In this way, it reduces the possibility of thread starvation.
+		- This mechanism ensures that the thread which has been waiting for the longest time will get the first opportunity to acquire the lock when the lock will become available. 
+		- In this way, it reduces the possibility of thread starvation.
+			
+		we can't achieve this by using synchronized keyword. and as a result sometimes a thread may experience starvation.
+
+		But, under `Lock` interface and inside `ReentrantLock` provides an option to enable a fairness policy.
 4. 
