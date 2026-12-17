@@ -36,4 +36,8 @@
 		we can't achieve this by using synchronized keyword. and as a result sometimes a thread may experience starvation.
 
 		But, under `Lock` interface and inside `ReentrantLock` provides an option to enable a fairness policy.
+3. How can we enable Fairness policy?
+
+	We can enable the Fairness policy by passing `true` to the `ReentrantLock` constructor. `ReentrantLock lock = new ReentrantLock(true);`
+
 4. 
