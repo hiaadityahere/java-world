@@ -40,7 +40,7 @@
 
 	We can enable the Fairness policy by passing `true` to the `ReentrantLock` constructor. `ReentrantLock lock = new ReentrantLock(true);`
 
-4. **What happens if we call `unlock()` method more than `lock()` ?**
+4. **What happens if we call `unlock()` method more number of time than `lock()` ?**
 
 	or
 
