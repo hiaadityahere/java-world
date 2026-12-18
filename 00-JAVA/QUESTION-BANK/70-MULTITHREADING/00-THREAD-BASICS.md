@@ -25,7 +25,7 @@
 
 	- Context switching is a mechanism in which the CPU switches its execution from one process to another process or one thread to another thread.
 	- Basically, when the CPU switches from one process to another, the operating system saves the current state of the running process, Then it loads the saved state of another process and resumes its execution.
-	- Context switching is expensive because whenever the CPU switches from one process or thread to another, it first CPU saves the current execution state and load the next execution state. During this time, the CPU is not performing actual application work.
+	- Context switching is expensive because whenever the CPU switches from one process or thread to another, first CPU saves the current execution state and load the next execution state. During this time, the CPU is not performing actual application work.
 
 5. **What is the difference between concurrency and parallelism?**
 
