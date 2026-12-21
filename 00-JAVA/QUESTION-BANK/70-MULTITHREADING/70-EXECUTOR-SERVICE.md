@@ -43,9 +43,8 @@
 
 4. **What is Future?**
 
-	- A `Future` is an object that represents the result of an asynchronous task which may not be available immediately but it will be available in the future once the task completes.
-	- A `Future` object is used with `ExecutorService.submit(Callable)`
-	- A `Future` object allows the developers to:
+	- A `Future` is an object which is used represent the result of an asynchronous task which may not be available immediately but it will be available in the future once the task completes.
+	- A `Future` object is used with, like - `ExecutorService.submit(Callable)` and it allows the developers to:
 		1. check whether the task is completed or not by using `isDone()` method.
 		2. cancel the task using `cancel()`;
 		3. get the result when it is ready by using `get()` method. when we use the `get()` method, the calling thread will enter into WAITING state till the task completes and result is available. 
