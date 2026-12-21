@@ -23,7 +23,7 @@
 	
 		If we create a new thread manually for every tasks then, we generally create a new thread for every task and it will automatically terminate after the task completion. there is no such mechanism that we can use the same thread again and again.
 
-	. **Difficult lifecycle management**
+	5. **Difficult lifecycle management**
 	
 		When we create a thread manually then it is developer's responsibility to manage their lifecycle such as:
 		- Starting threads
@@ -32,4 +32,8 @@
 		- proper termination
 
 
-6. 
+2. Executor Hierarchy
+
+	![executor-hierarchy](./images/executor-hierarchy.drawio.svg)
+
+3. What is Callable?
