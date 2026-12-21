@@ -36,4 +36,21 @@
 
 	![executor-hierarchy](./images/executor-hierarchy.drawio.svg)
 
-3. What is Callable?
+3. **What is Callable?**
+
+	- `Callable` is an interface which represents a task that can be executed asynchronously and returns a result and can throw checked exceptions. 
+	- It has single abstract method, that is `call()` and it works with `Future`.
+
+4. **What is Future?**
+
+	- A `Future` is an object that represents the result of an asynchronous task which may not be available immediately but it will be available in the future once the task completes.
+	- A `Future` object is used with `ExecutorService.submit(Callable)`
+	- A `Future` object allows the developers to:
+		1. check whether the task is completed or not by using `isDone()` method.
+		2. cancel the task using `cancel()`;
+		3. get the result when it is ready by using `get()` method. when we use the `get()` method, the calling thread will enter into WAITING state till the task completes and result is available. 
+	
+			Example: in the main thread calls `future.get()` method, then the main thread will not proceed ahead will be in BLOCKED state till the other thread which is doing task brings the result.
+		4. get exceptions using `get()` method.
+
+5. How a Thread Pool works internally
