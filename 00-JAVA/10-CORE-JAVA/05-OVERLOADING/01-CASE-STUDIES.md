@@ -11,7 +11,7 @@ This process is called **Automatic Promotion in Overloading**.
 # Case - 3
 ![[Pasted image 20261112142150.png]]
 # Case - 4
-![img](./images/Pasted image 20261112142856.png)
+!(img](./images/Pasted image 20261112142856.png)
 
 # Case - 5
 ![[Pasted image 20261112143139.png]]
