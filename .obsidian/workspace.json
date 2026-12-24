@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-JAVA/QUESTION-BANK/70-MULTITHREADING/00-THREAD-BASICS.md",
+                "file": "00-JAVA/QUESTION-BANK/40-OOP-CONCEPT.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "00-THREAD-BASICS"
+              "title": "40-OOP-CONCEPT"
             }
           }
         ]
@@ -203,6 +203,8 @@
   },
   "active": "085e781e1f85d119",
   "lastOpenFiles": [
+    "00-JAVA/QUESTION-BANK/00-CORE-JAVA.md",
+    "00-JAVA/QUESTION-BANK/70-MULTITHREADING/00-THREAD-BASICS.md",
     "00-JAVA/QUESTION-BANK/70-MULTITHREADING/70-EXECUTOR-SERVICE.md",
     "00-JAVA/QUESTION-BANK/70-MULTITHREADING/REENTRANTLOCK.md",
     "00-JAVA/QUESTION-BANK/70-MULTITHREADING/50-THREAD-EXECUTION-AND-EXCEPTION.md",
@@ -210,7 +212,6 @@
     "00-JAVA/QUESTION-BANK/70-MULTITHREADING/30-DAEMON-THREAD.md",
     "00-JAVA/QUESTION-BANK/70-MULTITHREADING/20-THREAD-PRIORITY.md",
     "00-JAVA/QUESTION-BANK/70-MULTITHREADING/10-CREATE-AND-RUN-A-THREAD.md",
-    "00-JAVA/QUESTION-BANK/70-MULTITHREADING/00-THREAD-BASICS.md",
     "00-JAVA/QUESTION-BANK/70-MULTITHREADING.md",
     "00-JAVA/QUESTION-BANK/110-SPRING-FRAMEWORK/10-SPRING-WEB-MVC.md",
     "00-JAVA/QUESTION-BANK/110-SPRING-FRAMEWORK/00-SPRING-CORE.md",
@@ -228,7 +229,6 @@
     "00-JAVA/10-CORE-JAVA/20-EXCEPTION-HANDLING/00-EXCEPTION-HANDLING.md",
     "00-JAVA/10-CORE-JAVA/50-MULTITHREADING/220-LOCK.md",
     "00-JAVA/QUESTION-BANK/90-JDBC.md",
-    "00-JAVA/QUESTION-BANK/60-EXCEPTION-HANDLING.md",
     "00-JAVA/10-CORE-JAVA/50-MULTITHREADING/images/define-a-thread.drawio.svg",
     "00-JAVA/QUESTION-BANK/70-MULTITHREADING/images/define-a-thread.drawio.svg",
     "00-JAVA/QUESTION-BANK/70-MULTITHREADING/images",
