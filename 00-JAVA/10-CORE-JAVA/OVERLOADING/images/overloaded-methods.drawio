@@ -1,0 +1,25 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="nBnvTLuf427Pq0m4E_ng">
+    <mxGraphModel dx="1414" dy="843" grid="1" gridSize="5" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="1800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="MrCjSmlFQ0YprGY3APqs-55" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Georgia;fontSize=15;" value="abs(int i)" vertex="1">
+          <mxGeometry height="30" width="75" x="180" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="MrCjSmlFQ0YprGY3APqs-56" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Georgia;fontSize=15;" value="abs(long l)" vertex="1">
+          <mxGeometry height="30" width="85" x="180" y="328" as="geometry" />
+        </mxCell>
+        <mxCell id="MrCjSmlFQ0YprGY3APqs-58" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Georgia;fontSize=15;" value="abs(float f)" vertex="1">
+          <mxGeometry height="30" width="85" x="180" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="MrCjSmlFQ0YprGY3APqs-59" parent="1" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;flipH=1;labelPosition=right;verticalLabelPosition=middle;align=left;verticalAlign=middle;legacyAnchorPoints=0;fontFamily=Georgia;fontSize=15;strokeColor=#FF0000;" value="" vertex="1">
+          <mxGeometry height="120" width="20" x="270" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="MrCjSmlFQ0YprGY3APqs-60" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Georgia;fontSize=15;fontStyle=1;fontColor=#FF0000;" value="Overloaded Methods" vertex="1">
+          <mxGeometry height="63" width="105" x="295" y="308.5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
