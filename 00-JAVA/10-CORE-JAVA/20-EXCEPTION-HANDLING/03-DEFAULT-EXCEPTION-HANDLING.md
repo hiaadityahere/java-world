@@ -13,7 +13,7 @@
 	![DEH](DEH.drawio.svg)
 
 Example-1:
-![Test.java](Test.png)
+![Test.java](00-JAVA/10-CORE-JAVA/20-EXCEPTION-HANDLING/images/Test.png)
 
 ![test-output](Test-output.png)
 

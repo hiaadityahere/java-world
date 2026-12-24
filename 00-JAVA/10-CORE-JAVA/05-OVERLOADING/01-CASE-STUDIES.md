@@ -1,10 +1,10 @@
 # Case -1 Automatic promotion in Overloading
 While resolving overloaded methods, if exact matched method is not available then, we won't get any compile-time error immediately. First it will promote argument to the next-level and check whether matched method is available or not. If match method is available then it will be considered and if matched method is not available then compiler promotes argument once again to the next level. This process will be continued until all possible promotions. Still if matched method is not available then we will get Compile-Time error. The following are all possible promotion in overloading.
-![automatic-promotion](./images/automatic-promotion.drawio.svg)
+![automatic-promotion](automatic-promotion.drawio.svg)
 This process is called **Automatic Promotion in Overloading**.
-![automatic-promotion-example-code](./images/automatic-promotion-example-code.drawio.svg)
+![automatic-promotion-example-code](automatic-promotion-example-code.drawio.svg)
 # Case - 2 
-![](./images/automatic-promotion-example-2-code.drawio.svg)
+![](automatic-promotion-example-2-code.drawio.svg)
 
 >[!NOTE]
 >While resolving overloaded methods, compiler will always give the preference for child type argument when compared with parent type argument.
