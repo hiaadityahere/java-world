@@ -11,7 +11,8 @@ This process is called **Automatic Promotion in Overloading**.
 # Case - 3
 ![[Pasted image 20261112142150.png]]
 # Case - 4
-![[Pasted image 20261112142856.png]]
+![img](./images/Pasted image 20261112142856.png)
+
 # Case - 5
 ![[Pasted image 20261112143139.png]]
 In General, Var-args method will get least priority means if no other method matched then only var-args method will get chance. it is exactly same as default case inside switch.
