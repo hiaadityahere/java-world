@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-JAVA/QUESTION-BANK/00-CORE-JAVA.md",
+                "file": "00-JAVA/10-CORE-JAVA/05-OVERLOADING/01-CASE-STUDIES.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "00-CORE-JAVA"
+              "title": "01-CASE-STUDIES"
             }
           }
         ]
@@ -201,8 +201,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8bf0306927ff6ed0",
+  "active": "085e781e1f85d119",
   "lastOpenFiles": [
+    "00-JAVA/QUESTION-BANK/00-CORE-JAVA.md",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/var-arg-overriding.drawio.svg",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/var-arg-overriding.drawio",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/var-arg-overloading-not-overriding.drawio.svg",
@@ -217,7 +218,6 @@
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/private-method.png",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/Pasted image 20261115114316.png",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/Parent.png",
-    "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/overriding-rules-for-exceptions.drawio.svg",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/overriding-rules-for-exceptions.drawio",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/overriding-abstract-and-non-abstract.drawio",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/modifiers-no-restriction.drawio",
@@ -240,7 +240,6 @@
     "00-JAVA/10-CORE-JAVA/05-OVERLOADING/01-CASE-STUDIES.md",
     "00-JAVA/10-CORE-JAVA/05-OVERLOADING/00.md",
     "00-JAVA/QUESTION-BANK/40-OOP-CONCEPT.md",
-    "00-JAVA/QUESTION-BANK/00-CORE-JAVA.md",
     "00-JAVA/QUESTION-BANK/70-MULTITHREADING/00-THREAD-BASICS.md",
     "00-JAVA/QUESTION-BANK/70-MULTITHREADING/70-EXECUTOR-SERVICE.md",
     "00-JAVA/QUESTION-BANK/70-MULTITHREADING/REENTRANTLOCK.md",
