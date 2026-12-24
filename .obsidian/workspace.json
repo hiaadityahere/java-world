@@ -15,7 +15,10 @@
               "state": {
                 "file": "00-JAVA/QUESTION-BANK/70-MULTITHREADING/00-THREAD-BASICS.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "00-THREAD-BASICS"
