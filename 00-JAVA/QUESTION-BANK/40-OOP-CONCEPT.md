@@ -33,6 +33,9 @@
 5. Is it possible to have a concrete method in an interface?
 6. What is the diamond problem in Java, and how does Java handle it?
 7. Abstract classes and interfaces seem to do similar work. What is the difference, and when would you use each?
+
+	Abstract Class and Interface both are used to achieve 
+
 8. What is a functional interface? Can you give examples of existing ones?
 9. What is the difference between a functional interface and a marker interface?
 10. What is a marker interface?

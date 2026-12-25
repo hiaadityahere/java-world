@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-JAVA/10-CORE-JAVA/10-OBJECT-ORIENTED-PROGRAMMING/120-WRAP-UP/00-ENCAPSULATION-VS-ABSTRACTION.md",
+                "file": "00-JAVA/QUESTION-BANK/40-OOP-CONCEPT.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "00-ENCAPSULATION-VS-ABSTRACTION"
+              "title": "40-OOP-CONCEPT"
             }
           }
         ]
@@ -86,7 +86,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 335.1000061035156
+    "width": 335.1000061035156,
+    "collapsed": true
   },
   "right": {
     "id": "da37fefebc188a99",
@@ -203,6 +204,8 @@
   },
   "active": "844f80461aff2d09",
   "lastOpenFiles": [
+    "00-JAVA/QUESTION-BANK/00-CORE-JAVA.md",
+    "00-JAVA/10-CORE-JAVA/10-OBJECT-ORIENTED-PROGRAMMING/120-WRAP-UP/00-ENCAPSULATION-VS-ABSTRACTION.md",
     "00-JAVA/10-CORE-JAVA/10-OBJECT-ORIENTED-PROGRAMMING/60-ABSTRACTION/20-INTERFACE/70-INTERFACE-VS-ABSTRACT-CLASS-VS-CONCRETE-CLASS.md",
     "00-JAVA/10-CORE-JAVA/10-OBJECT-ORIENTED-PROGRAMMING/60-ABSTRACTION/20-INTERFACE/10-INTERFACE-DECLARATION-AND-IMPLEMENTATION.md",
     "00-JAVA/10-CORE-JAVA/10-OBJECT-ORIENTED-PROGRAMMING/60-ABSTRACTION/20-INTERFACE/00-INTRODUCTION.md",
@@ -216,7 +219,6 @@
     "00-JAVA/10-CORE-JAVA/05-OVERLOADING/01-CASE-STUDIES.md",
     "00-JAVA/10-CORE-JAVA/05-OVERLOADING/images/Pasted image 20261112142856.png",
     "00-JAVA/10-CORE-JAVA/05-OVERLOADING/images/Pasted image 20261112142150.png",
-    "00-JAVA/QUESTION-BANK/00-CORE-JAVA.md",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/var-arg-overriding.drawio.svg",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/var-arg-overriding.drawio",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/var-arg-overloading-not-overriding.drawio.svg",
@@ -247,7 +249,6 @@
     "00-JAVA/10-CORE-JAVA/OVERRIDING/20-OVERRIDING-WITH-RESPECT-TO-STATIC-METHOD.md",
     "00-JAVA/10-CORE-JAVA/OVERRIDING/10-RULES-OF-OVERRIDING.md",
     "00-JAVA/10-CORE-JAVA/OVERRIDING/00.md",
-    "00-JAVA/10-CORE-JAVA/05-OVERLOADING/00.md",
-    "00-JAVA/QUESTION-BANK/40-OOP-CONCEPT.md"
+    "00-JAVA/10-CORE-JAVA/05-OVERLOADING/00.md"
   ]
 }
