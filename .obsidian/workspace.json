@@ -86,7 +86,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 335.1000061035156
+    "width": 335.1000061035156,
+    "collapsed": true
   },
   "right": {
     "id": "da37fefebc188a99",
