@@ -36,7 +36,7 @@
 
 	Abstract Class and Interface both are used to achieve **abstraction** but they use in different scenarios. Let me explain -
 
-	Suppose as a developer i decide that every payment class like `UPI`, `card`, and `netBanking` must have a pay functionality. I have decided **what** has to be done but other person who is responsible for implementation, he will decide the **how** part. in this scenario i will use `PaymentProcessor` as an interface which provides the contract and the implementing classes `UPI`, `card`, and `netBanking` must have to give the implementation.
+	Suppose as a developer i decide that every payment class like `UPI`, `card`, and `netBanking` must have a pay functionality. I have decided **what** has to be done but other developer who is responsible for implementation, he will decide the **how** part. in this scenario i will use `PaymentProcessor` as an interface which provides the contract and the implementing classes `UPI`, `card`, and `netBanking` must have to give the implementation.
 
 	Second Scenario - Some functionality is **common** for all classes like validating the amount which i don't want to write again and again for all classes. so i will implement that part myself and leave the remaining methods as abstract. there i will use an **abstract class**. which contains both abstract as well as concrete methods means it provides **partial implementation**.
 
