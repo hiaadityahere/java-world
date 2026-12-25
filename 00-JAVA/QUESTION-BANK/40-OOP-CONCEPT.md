@@ -36,21 +36,21 @@
 
 	Abstract Class and Interface both are used to achieve **abstraction** but they serve different purposes. Let me explain with a scenario.
 
-	Suppose i am dash and i decide that every payment class like UPI, card, and net banking must have a pay functionality. I have decided **what** has to be done but other person who is responsible for implementation, he will decide the **how** part. in this scenario i will use `PaymentProcessor` as an interface which provides the contract and the implementing classes UPI, card, and net banking must have to give the implementation.
+	Suppose as a developer i decide that every payment class like UPI, card, and net banking must have a pay functionality. I have decided **what** has to be done but other person who is responsible for implementation, he will decide the **how** part. in this scenario i will use `PaymentProcessor` as an interface which provides the contract and the implementing classes UPI, card, and net banking must have to give the implementation.
 
 	Second Scenario - Some functionality is **common** for all classes like validating the amount which i don't want to write again and again for all classes. so i will implement that part myself and leave the remaining methods as abstract. there i will use an **abstract class**. which contains both abstract as well as concrete methods means it provides **partial implementation**.
 
 	these are design-wise difference between an interface and an abstract class.
 
-now, the technical differences between an interface and an abstract class are - 
-1. A class can extend only one abstract class but it implements multiple interfaces and in this way Java supports **multiple inheritance**.
-2. An abstract class can have **constructors** and **instance variables** so that it can maintain the state across all the implementing classes but interface cannot have a constructor and its variables are by default public static final whether we write or not.
+	now, the technical differences between an interface and an abstract class are - 
+	1. A class can extend only one abstract class but it implements multiple interfaces and in this way Java supports **multiple inheritance**.
+	2. An abstract class can have **constructors** and **instance variables** so that it can maintain the state across all the implementing classes but interface cannot have a constructor and its variables are by default public static final whether we write or not.
 
-Now, from Java 8 onwards, an interface can also contain method with body using default and static method and from Java 9 onwards it can contain private method. means i can say interface can contain abstract methods as well as concrete methods. 
-
-now it will become more confusing that why we need interface if we already has an abstract class because interface also starts containing abstract as well as concrete methods.
-
-The answer is- **Backward compatibility**. by using an interface we can achieve backward compatibility.
+	Now, from Java 8 onwards, an interface can also contain method with body using default and static method and from Java 9 onwards it can contain private method. means i can say interface can contain abstract methods as well as concrete methods. 
+	
+	now it will become more confusing that why we need interface if we already has an abstract class because interface also starts containing abstract as well as concrete methods.
+	
+	The answer is- **Backward compatibility**. by using an interface we can achieve backward compatibility.
 
 	Suppose we are using abstract class which is extended by UPI, card, and net banking classes. after 2-3 years, a new requirement comes where i need the functionality for refund where i have requirement that UPI and card will support it, but suppose netBakning will not.
 
