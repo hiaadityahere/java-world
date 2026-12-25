@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "6420c38d40f76e57",
+        "id": "421583879ef0bb1d",
         "type": "tabs",
         "children": [
           {
-            "id": "085e781e1f85d119",
+            "id": "844f80461aff2d09",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-JAVA/10-CORE-JAVA/05-OVERLOADING/01-CASE-STUDIES.md",
+                "file": "00-JAVA/10-CORE-JAVA/10-OBJECT-ORIENTED-PROGRAMMING/60-ABSTRACTION/20-INTERFACE/110-CLONING/00-INTRODUCTION.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "01-CASE-STUDIES"
+              "title": "00-INTRODUCTION"
             }
           }
         ]
@@ -86,7 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 433.5
+    "width": 335.1000061035156
   },
   "right": {
     "id": "da37fefebc188a99",
@@ -201,8 +201,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "085e781e1f85d119",
+  "active": "844f80461aff2d09",
   "lastOpenFiles": [
+    "00-JAVA/10-CORE-JAVA/10-OBJECT-ORIENTED-PROGRAMMING/60-ABSTRACTION/20-INTERFACE/110-CLONING/00-INTRODUCTION.md",
+    "00-JAVA/10-CORE-JAVA/10-OBJECT-ORIENTED-PROGRAMMING/60-ABSTRACTION/20-INTERFACE/110-CLONING",
+    "00-JAVA/10-CORE-JAVA/05-OVERLOADING/01-CASE-STUDIES.md",
     "00-JAVA/10-CORE-JAVA/05-OVERLOADING/images/Pasted image 20261112142856.png",
     "00-JAVA/10-CORE-JAVA/05-OVERLOADING/images/Pasted image 20261112142150.png",
     "00-JAVA/QUESTION-BANK/00-CORE-JAVA.md",
@@ -218,13 +221,11 @@
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/private-methods-not-overridden.drawio.svg",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/private-methods-not-overridden.drawio",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/private-method.png",
-    "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/Pasted image 20261115114316.png",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/overriding-rules-for-exceptions.drawio",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/overriding-abstract-and-non-abstract.drawio",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/modifiers-no-restriction.drawio",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/method-signature.drawio",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/method-hiding-example.drawio",
-    "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/method-hiding-example-output.drawio",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/60-POLYMORPHISM-OVERVIEW.md",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/50-CONCLUSION.md",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/40-OVERRIDING-WITH-RESPECT-TO-VARIABLES.md",
@@ -238,7 +239,6 @@
     "00-JAVA/10-CORE-JAVA/OVERRIDING/20-OVERRIDING-WITH-RESPECT-TO-STATIC-METHOD.md",
     "00-JAVA/10-CORE-JAVA/OVERRIDING/10-RULES-OF-OVERRIDING.md",
     "00-JAVA/10-CORE-JAVA/OVERRIDING/00.md",
-    "00-JAVA/10-CORE-JAVA/05-OVERLOADING/01-CASE-STUDIES.md",
     "00-JAVA/10-CORE-JAVA/05-OVERLOADING/00.md",
     "00-JAVA/QUESTION-BANK/40-OOP-CONCEPT.md",
     "00-JAVA/QUESTION-BANK/70-MULTITHREADING/00-THREAD-BASICS.md",
