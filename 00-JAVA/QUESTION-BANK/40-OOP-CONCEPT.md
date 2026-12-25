@@ -36,7 +36,7 @@
 
 	Abstract Class and Interface both are used to achieve **abstraction** but they use in different scenarios. Let me explain -
 
-	Suppose as a developer i decide that every payment class like UPI, card, and netBanking must have a pay functionality. I have decided **what** has to be done but other person who is responsible for implementation, he will decide the **how** part. in this scenario i will use `PaymentProcessor` as an interface which provides the contract and the implementing classes UPI, card, and net banking must have to give the implementation.
+	Suppose as a developer i decide that every payment class like `UPI`, `card`, and netBanking must have a pay functionality. I have decided **what** has to be done but other person who is responsible for implementation, he will decide the **how** part. in this scenario i will use `PaymentProcessor` as an interface which provides the contract and the implementing classes `UPI`, `card`, and `netBanking` must have to give the implementation.
 
 	Second Scenario - Some functionality is **common** for all classes like validating the amount which i don't want to write again and again for all classes. so i will implement that part myself and leave the remaining methods as abstract. there i will use an **abstract class**. which contains both abstract as well as concrete methods means it provides **partial implementation**.
 
@@ -52,11 +52,11 @@
 	
 	The answer is- **Backward compatibility**. by using an interface we can achieve backward compatibility.
 
-	Suppose we are using abstract class which is extended by UPI, card, and net banking classes. after 2-3 years, a new requirement comes where i need the functionality for refund where i have requirement that UPI and card will support it, but suppose netBakning will not.
+	Suppose we are using abstract class which is extended by `UPI`, `card`, and `netBanking` classes. after 2-3 years, a new requirement comes where i need the functionality for refund where i have requirement that `UPI` and `card` will support it, but suppose netBakning will not.
 
-	If I add refund as an **abstract method** in the abstract class, **all three classes must implement it**. Net banking doesn't need it, but still it has to give a **blank implementation**, otherwise the code will not compile.
+	If I add refund as an **abstract method** in the abstract class, **all three classes must implement it**. `netBanking` doesn't need it, but still it has to give a **blank implementation**, otherwise the code will not compile.
 
-	But in the interface, I can add refund as a **default method**. It works as an **optional** functionality. UPI and card will **override** it, and net banking can simply ignore it. No change is required there.
+	But in the interface, I can add refund as a **default method**. It works as an **optional** functionality. `UPI` and `card` will **override** it, and `netBanking` can simply ignore it. No change is required there.
 
 	This is **backward compatibility** where when we add a new feature, the classes which need it can implement easily but the classes which don't need it can ignore it.
 
