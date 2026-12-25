@@ -34,7 +34,7 @@
 6. What is the diamond problem in Java, and how does Java handle it?
 7. Abstract classes and interfaces seem to do similar work. What is the difference, and when would you use each?
 
-	Abstract Class and Interface both are used to achieve **abstraction** but they serve different purposes. Let me explain with a scenario.
+	Abstract Class and Interface both are used to achieve **abstraction** but they use in different scenarios. Let me explain -
 
 	Suppose as a developer i decide that every payment class like UPI, card, and net banking must have a pay functionality. I have decided **what** has to be done but other person who is responsible for implementation, he will decide the **how** part. in this scenario i will use `PaymentProcessor` as an interface which provides the contract and the implementing classes UPI, card, and net banking must have to give the implementation.
 
