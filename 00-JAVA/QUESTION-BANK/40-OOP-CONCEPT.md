@@ -36,6 +36,22 @@
 
 	Abstract Class and Interface both are used to achieve **abstraction** but they serve different purposes. Let me explain with a scenario.
 
+	Suppose we are using abstract class which is extended by UPI, card, and net banking classes. after 2-3 years, a new requirement comes where i need the functionality for refund where i have requirement that UPI and card will support it, but suppose netBakning will not.
+
+	If I add refund as an **abstract method** in the abstract class, **all three classes must implement it**. Net banking doesn't need it, but still it has to give a **blank implementation**, otherwise the code will not compile.
+
+	But in the interface, I can add refund as a **default method**. It works as an **optional** functionality. UPI and card will **override** it, and net banking can simply ignore it. No change is required there.
+
+	This is **backward compatibility** where when we add a new feature, the classes which need it can implement easily but the classes which don't need it can ignore it.
+
+	The reason for adding private methods inside interface is - when more than one default method needs a common functionality, there we can add the common logic inside the private method so it can be reused and, also it will be hidden from the implementing classes. 
+
+	The reason for adding static methods inside interface is - when we have a **utility method** which is related to the interface and which **does not depend on any object**. we can call it using the interface name.
+
+	So, in conclusion i can say :
+	- if we want to define a **contract** and add new features without breaking the implementing classes, we will use an **interface**.
+	- If we want to share **common code and state** across all extended classes, we will use an **abstract class**."
+
 8. What is a functional interface? Can you give examples of existing ones?
 9. What is the difference between a functional interface and a marker interface?
 10. What is a marker interface?
