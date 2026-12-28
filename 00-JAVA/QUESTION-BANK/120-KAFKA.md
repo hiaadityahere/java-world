@@ -33,4 +33,8 @@
 
 	Kafka
 
-8. 
+8. How does Kafka achieve loose coupling?
+
+
+
+9. 
