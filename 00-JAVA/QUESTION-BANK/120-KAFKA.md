@@ -37,4 +37,9 @@
 
 	Kafka introduced a middleware called **Kafka Cluster**, where the producer publishes messages to Kafka without directly communicating with the consumer and the consumer independently reads and processes messages from Kafka. In this way, Kafka achieves **loose coupling** between producers and consumers.
 
-9. 
+9. How does microservices communicate to each other?
+
+	Two ways:
+	
+
+10. 
