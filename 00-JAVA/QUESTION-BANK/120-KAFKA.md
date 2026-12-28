@@ -35,6 +35,6 @@
 
 8. How does Kafka achieve loose coupling?
 
-	Kafka introduced a middleware 'Kafka Cluster' where publisher publish the messages without worrying whether the messages are read by the Consumer or not. In this way Kafka achieve loose-coupling.
+	Kafka introduced a middleware called **Kafka Cluster**, where the producer publishes messages to Kafka without directly communicating with the consumer and the consumer independently reads and processes messages from Kafka. In this way, Kafka achieves **loose coupling** between producers and consumers.
 
 9. 
