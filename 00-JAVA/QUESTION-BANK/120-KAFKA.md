@@ -1,4 +1,4 @@
-1. What are ways of communication?
+1. What are ways of communication / How does microservices communicate to each other?
 
 	Two ways:
 	1. Synchronous
@@ -40,6 +40,7 @@
 9. How does microservices communicate to each other?
 
 	Two ways:
-	1. Synchronous Communication (request-response)
+	1. Synchronous Communication (request-response : REST, gRPC, GraphQL)
+	2. Asynchronous Communication ()
 
 10. 
