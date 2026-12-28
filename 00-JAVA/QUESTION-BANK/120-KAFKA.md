@@ -25,4 +25,12 @@
 
 	Before Kafka, services like `OrderService` had to communicate directly with `DeliveryService` through synchronous API calls. If `DeliveryService` was slow or unavailable, `OrderService` had to wait or face request failures.
 
-6. 
+6. Which middleware you are using in your project?
+
+	Kafka
+
+7. Which messaging system you are using in your project?
+
+	Kafka
+
+8. 
