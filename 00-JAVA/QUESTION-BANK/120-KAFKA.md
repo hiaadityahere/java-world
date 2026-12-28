@@ -8,13 +8,13 @@
 
 	Synchronous is a way of communication where the sender (caller) waits for the response from the receiver before continuing its execution.
 
-	**Example:** Phone call, REST API communication
+	**Example:** Phone call, REST API communication, gRPC, GraphQL
 
 3. What is Asynchronous way of communication?
 
 	Asynchronous is a way of communication where sender (caller) does not wait for an immediate response from the receiver. It is just fire and forget. The sender can continue its execution without waiting for the receiver's response.
 
-	**Example:** Postal Card, Kafka
+	**Example:** Postal Card, Kafka, RabbitMQ
 
 4. Define what is Kafka?
 
@@ -37,10 +37,6 @@
 
 	Kafka introduced a middleware called **Kafka Cluster**, where the producer publishes messages to Kafka without directly communicating with the consumer and the consumer independently reads and processes messages from Kafka. In this way, Kafka achieves **loose coupling** between producers and consumers.
 
-9. How does microservices communicate to each other?
-
-	Two ways:
-	1. Synchronous Communication (request-response : REST, gRPC, GraphQL)
-	2. Asynchronous Communication ()
+9. 
 
 10. 
