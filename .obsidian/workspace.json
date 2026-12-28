@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "421583879ef0bb1d",
+        "id": "375c3b9d9ff6933e",
         "type": "tabs",
         "children": [
           {
-            "id": "844f80461aff2d09",
+            "id": "6a0876c81e06ecdf",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-JAVA/QUESTION-BANK/40-OOP-CONCEPT.md",
+                "file": "00-JAVA/QUESTION-BANK/120-KAFKA.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "40-OOP-CONCEPT"
+              "title": "120-KAFKA"
             }
           }
         ]
@@ -202,8 +202,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "844f80461aff2d09",
+  "active": "6a0876c81e06ecdf",
   "lastOpenFiles": [
+    "00-JAVA/QUESTION-BANK/120-KAFKA.md",
+    "00-JAVA/QUESTION-BANK/40-OOP-CONCEPT.md",
     "00-JAVA/QUESTION-BANK/00-CORE-JAVA.md",
     "00-JAVA/10-CORE-JAVA/10-OBJECT-ORIENTED-PROGRAMMING/120-WRAP-UP/00-ENCAPSULATION-VS-ABSTRACTION.md",
     "00-JAVA/10-CORE-JAVA/10-OBJECT-ORIENTED-PROGRAMMING/60-ABSTRACTION/20-INTERFACE/70-INTERFACE-VS-ABSTRACT-CLASS-VS-CONCRETE-CLASS.md",
@@ -247,8 +249,6 @@
     "00-JAVA/10-CORE-JAVA/OVERRIDING/40-OVERRIDING-WITH-RESPECT-TO-VARIABLES.md",
     "00-JAVA/10-CORE-JAVA/OVERRIDING/30-OVERRIDING-WITH-RESPECT-TO-VAR-ARGS-METHOD.md",
     "00-JAVA/10-CORE-JAVA/OVERRIDING/20-OVERRIDING-WITH-RESPECT-TO-STATIC-METHOD.md",
-    "00-JAVA/10-CORE-JAVA/OVERRIDING/10-RULES-OF-OVERRIDING.md",
-    "00-JAVA/10-CORE-JAVA/OVERRIDING/00.md",
-    "00-JAVA/10-CORE-JAVA/05-OVERLOADING/00.md"
+    "00-JAVA/10-CORE-JAVA/OVERRIDING/10-RULES-OF-OVERRIDING.md"
   ]
 }
