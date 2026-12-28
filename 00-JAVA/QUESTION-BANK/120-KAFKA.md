@@ -12,4 +12,17 @@
 
 3. What is Asynchronous way of communication?
 
-4. 
+	Asynchronous is a way of communication where sender (caller) does not wait for an immediate response from the receiver. It is just fire and forget. The sender can continue its execution without waiting for the receiver's response.
+
+	**Example:** Postal Card, Kafka
+
+4. Define what is Kafka?
+
+	- Kafka is a messaging system which allows us to establish asynchronous communication between two parties.
+	- Kafka is originally build by LinkedIn which works on a **publish-subscribe model** and it allows system to send and receive data **durably** and **efficiently**.
+
+5. Why Kafka Introduced?
+
+	Before Kafka, services like `OrderService` had to communicate directly with `DeliveryService` through synchronous API calls. If `DeliveryService` was slow or unavailable, `OrderService` had to wait or face request failures.
+
+6. 
