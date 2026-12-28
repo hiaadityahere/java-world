@@ -40,6 +40,6 @@
 9. How does microservices communicate to each other?
 
 	Two ways:
-	
+	1. Synchronous Communication (request-response)
 
 10. 
