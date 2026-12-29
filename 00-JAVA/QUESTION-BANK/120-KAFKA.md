@@ -37,6 +37,13 @@
 
 	Kafka introduced a middleware called **Kafka Cluster**, where the producer publishes messages to Kafka without directly communicating with the consumer and the consumer independently reads and processes messages from Kafka. In this way, Kafka achieves **loose coupling** between producers and consumers.
 
-9. 
+9. Define what is Topic?
+	- A topic is a durable, append-only log of related messages which is identify by a unique name.
+	- Think of topics as **labelled logs**, where each label represents a particular category of messages.
 
-10. 
+	Example:
+	- `order-topic` – Stores order-related events.
+	- `payment-topic` – Stores payment-related events.
+	- `delivery-topic` – Stores delivery-related events.
+	
+10. What is R
