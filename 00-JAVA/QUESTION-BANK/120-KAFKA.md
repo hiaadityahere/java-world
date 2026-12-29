@@ -46,4 +46,18 @@
 	- `payment-topic` – Stores payment-related events.
 	- `delivery-topic` – Stores delivery-related events.
 	
-10. What is R
+10. What is Retention Period?
+
+	The **Retention Period** is a configured amount of time for which a broker keeps a published messages in a topic and after that they become eligible for deletion based on the retention policy.
+
+	Default Retention Period is 7 days.
+
+11. What is Kafka Cluster?
+	- A **Kafka Cluster** is a distributed system which consists of multiple interconnected Kafka brokers that work together as a single logical system to store, manage, and process real-time event streams.
+	- It acts as middleware between a Producer and Consumer.
+
+12. What is Broker?
+
+	Within a Cluster an individual server is known as a **Broker** and it is responsible for storing, managing and serving messages.
+
+13. 
