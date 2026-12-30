@@ -68,8 +68,8 @@
 
 	Suppose `order-topic` publishes an `OrderPlaced` event to Kafka.
 	
-	- `PaymentService` consumes the event to process payment.
-	- `DeliveryService` consumes the same event to initiate delivery.
-	- `NotificationService` consumes the same event to send an order confirmation.
+	- `payment-topic` consumes the event to process payment.
+	- `delivery-topic` consumes the same event to initiate delivery.
+	- `notification-topic` consumes the same event to send an order confirmation.
 
 14. 
