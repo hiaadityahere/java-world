@@ -103,4 +103,8 @@
 								≈ 800 TB.
 	```
 
-15. 
+15. What exception does Apache Kafka throw when the replication factor configured for a topic is greater than the number of available brokers in the Kafka cluster?
+
+	
+
+16. 
