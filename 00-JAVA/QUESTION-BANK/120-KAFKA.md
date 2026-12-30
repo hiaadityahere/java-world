@@ -70,4 +70,37 @@
 	- `PaymentService` consumes the event from `order-topic` to process payment.    
 	- `DeliveryService` consumes the same event from `order-topic` to initiate delivery.
 	- `NotificationService` consumes the same event from `order-topic` to send an order confirmation.
-14. 
+14. How do you plan your Kafka Cluster sizing?
+	```text
+	Orders placed per second = 10,000
+	Average message size = 10 KB
+	Retention Period = 30 days
+	Replication Factor = 3
+	
+	Step 1: Calculate incloming data per second = 
+				
+				= 10,000 × 10
+				= 100,000 KB/sec
+				= 100 MB/sec
+				
+	Step 2: Calculate incomind data per day
+	
+				= 100 × 86,400
+				= 86,40,000 MB/day
+				= 8.64 TB/day
+				
+	Step 3: Calculate storage for 30 days
+	
+				= 8.64 × 30
+				= 259.2 TB
+				
+	Step 4: For 3 Replication Factor 
+	
+				= 259.2 × 3
+				= 777.6 TB
+				
+	Final Storage requirement = 777.6 TB for 30 days.
+								≈ 800 TB.
+	```
+
+15. 
