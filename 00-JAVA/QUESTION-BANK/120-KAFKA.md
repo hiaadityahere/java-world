@@ -64,4 +64,12 @@
 
 	It is not necessary that once a consumer has consumed a message, no other consumer will need that message later. Kafka keeps messages stored so that other consumers can read them independently. Even the same consumer can re-read messages when required.
 
+	**Example:**
+
+	Suppose `order-topic` publishes an `OrderPlaced` event to Kafka.
+	
+	- `PaymentService` consumes the event to process payment.
+	- `DeliveryService` consumes the same event to initiate delivery.
+	- `NotificationService` consumes the same event to send an order confirmation.
+
 14. 
