@@ -60,4 +60,8 @@
 
 	Within a Cluster an individual server is known as a **Broker** and it is responsible for storing, managing and serving messages.
 
-13. 
+13. **Why doesn't Kafka immediately delete messages after they have been consumed by a consumer?**
+
+	It is not necessary that once a consumer has consumed a message, no other consumer will need that message later. Kafka keeps messages stored so that other consumers can read them independently. Even the same consumer can re-read messages when required.
+
+14. 
