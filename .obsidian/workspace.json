@@ -11,10 +11,17 @@
             "id": "584e8a0e22d16efc",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "00-JAVA/20-ADVANCED-JAVA/50-SPRING/00-SPRING-CORE/60-BEAN-SCOPE/00-INTRODUCTION-TO-BEAN-SCOPE.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "00-INTRODUCTION-TO-BEAN-SCOPE"
             }
           }
         ]
