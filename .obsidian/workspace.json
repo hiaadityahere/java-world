@@ -4,41 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "8a0d52bd111d4e15",
+        "id": "b61b27f0bc0fc43b",
         "type": "tabs",
         "children": [
           {
-            "id": "162c6e1b95f4d414",
+            "id": "584e8a0e22d16efc",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00-JAVA/QUESTION-BANK/110-SPRING/20-SPRING-BOOT.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "20-SPRING-BOOT"
-            }
-          },
-          {
-            "id": "bc7d5303e077f4b4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/30-REST.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "30-REST"
+              "title": "New tab"
             }
           }
         ]
@@ -218,14 +194,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "162c6e1b95f4d414",
+  "active": "584e8a0e22d16efc",
   "lastOpenFiles": [
-    "00-JAVA/QUESTION-BANK/110-SPRING/30-REST-API.md",
+    "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/30-REST.md",
     "00-JAVA/QUESTION-BANK/110-SPRING/20-SPRING-BOOT.md",
+    "00-JAVA/QUESTION-BANK/110-SPRING/30-REST-API.md",
     "00-JAVA/QUESTION-BANK/110-SPRING/10-SPRING-WEB-MVC.md",
     "00-JAVA/QUESTION-BANK/110-SPRING/00-SPRING-CORE.md",
     "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/00-INTRODUCTION.md",
-    "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/30-REST.md",
     "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/20-STATEFUL-STATELESS.md",
     "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/10-STATEFUL-STATELESS.md",
     "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/images/spring-boot-profile.png",
