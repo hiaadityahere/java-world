@@ -34,7 +34,7 @@
 
 	`@SpringBootApplication` is a meta-annotation which is applied on the main class of a spring Boot application. 
 
-	This annotation is a combination of `@Configuration`, `@EnableAutoConfiguration`and `@ComponentScan`.
+	This annotation is a combination of `@SpringBootConfiguration`, `@EnableAutoConfiguration`and `@ComponentScan`.
 
 	1. `@SpringBootConfiguration`
 
@@ -47,6 +47,4 @@
 	3. `@ComponentScan`
 
 		`@ComponentScan` is used to tell spring boot that scan the mentioned package and its subpackages for the class which is annotated with `@Component`, `@Service`, `@Repository`, `@Controller` etc. and register their objects as a bean.	
-	
-	4. 
 10. 
