@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-JAVA/QUESTION-BANK/110-SPRING/20-SPRING-BOOT.md",
+                "file": "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/00-INTRODUCTION.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "20-SPRING-BOOT"
+              "title": "00-INTRODUCTION"
             }
           }
         ]
@@ -86,7 +86,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 335.1000061035156
+    "width": 335.1000061035156,
+    "collapsed": true
   },
   "right": {
     "id": "da37fefebc188a99",
@@ -201,11 +202,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8bf0306927ff6ed0",
+  "active": "162c6e1b95f4d414",
   "lastOpenFiles": [
+    "00-JAVA/QUESTION-BANK/110-SPRING/20-SPRING-BOOT.md",
+    "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/images/spring-boot-profile.png",
+    "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/images/hibernate-jpa1.png",
+    "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/images/stateless_vs_stateful.png",
+    "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/images/hibernate-jpa2.png",
+    "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/images",
+    "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/00-INTRODUCTION.md",
     "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT",
     "00-JAVA/QUESTION-BANK/110-SPRING/10-SPRING-WEB-MVC.md",
-    "00-JAVA/QUESTION-BANK/110-SPRING/20-SPRING-BOOT.md",
     "00-JAVA/QUESTION-BANK/100-ANNOTATIONS.md",
     "00-JAVA/QUESTION-BANK/120-KAFKA.md",
     "00-JAVA/QUESTION-BANK/40-OOP-CONCEPT.md",
@@ -230,24 +237,17 @@
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/var-arg-overloading-not-overriding.drawio",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/static-to-non-static-error.png",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/runtime-polymorphism.png",
-    "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/runtime-polymorphism.drawio.svg",
-    "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/reverse-modifier-no-restriction.png",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/runtime-polymorphism.drawio",
-    "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/private-methods-not-overridden.drawio.svg",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/private-methods-not-overridden.drawio",
-    "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/private-method.png",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/overriding-rules-for-exceptions.drawio",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/overriding-abstract-and-non-abstract.drawio",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/modifiers-no-restriction.drawio",
-    "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/method-signature.drawio",
-    "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/method-hiding-example.drawio",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/60-POLYMORPHISM-OVERVIEW.md",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/50-CONCLUSION.md",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/40-OVERRIDING-WITH-RESPECT-TO-VARIABLES.md",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/30-OVERRIDING-WITH-RESPECT-TO-VAR-ARGS-METHOD.md",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/20-OVERRIDING-WITH-RESPECT-TO-STATIC-METHOD.md",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/10-RULES-OF-OVERRIDING.md",
-    "00-JAVA/10-CORE-JAVA/06-OVERRIDING/00.md",
-    "00-JAVA/10-CORE-JAVA/OVERRIDING/50-CONCLUSION.md"
+    "00-JAVA/10-CORE-JAVA/06-OVERRIDING/00.md"
   ]
 }
