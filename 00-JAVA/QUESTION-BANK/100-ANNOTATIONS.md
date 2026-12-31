@@ -37,5 +37,16 @@
 	This annotation is a combination of `@Configuration`, `@EnableAutoConfiguration`and `@ComponentScan`.
 
 	1. `@SpringBootConfiguration`
-	2. 
+
+		`@SpringBootConfiguration` annotation is an advanced version of `@Configuration` which is used to tell spring boot that this class is a source of been definitions.	
+	
+	2. `@EnableAutoConfiguration`
+
+		`@EnableAutoConfiguration` annotation is used to tell spring boot to automatically configures our application based on the dependencies available in the classpath.	
+	
+	3. `@ComponentScan`
+
+		`@ComponentScan` is used to tell spring boot that scan the mentioned package and its subpackages for the class which is annotated with `@Component`, `@Service`, `@Repository`, `@Controller` etc. and register their objects as a bean.	
+	
+	4. 
 10. 
