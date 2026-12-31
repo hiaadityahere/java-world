@@ -30,4 +30,10 @@
 
 	**@Scope** is a class-level or method-level annotation which is used to tell the Spring IoC Container what scope or lifecycle a bean should have, such as Singleton, Prototype, Request, or Session.
 
-9. @SpringBootApplication
+9. <mark>@SpringBootApplication</mark>
+
+	`@SpringBootApplication` is a meta-annotation which is applied on the main class of a spring Boot application. 
+
+	This annotation is a combination of `@Configuration`, `@EnableAutoConfiguration`and `@ComponentScan`.
+
+10. 
