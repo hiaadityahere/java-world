@@ -97,6 +97,8 @@
 12. **Why would you disable a specific auto-configuration class in Spring Boot?**
 
 	There can be multiple reasons:
-	1. 
+	1. When Spring Boot automatically configures components that are not required by our application.
+	2. When the default auto-configuration conflicts with our custom configuration.
+	3. When we want to configure a particular component manually instead of relying on Spring Boot's default configuration.
 
 13. 
