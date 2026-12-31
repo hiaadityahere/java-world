@@ -38,7 +38,7 @@
 
 	1. `@SpringBootConfiguration`
 
-		`@SpringBootConfiguration` annotation is an advanced version of `@Configuration` which is used to tell spring boot that this class is a source of been definitions.	
+		`@SpringBootConfiguration` annotation is an advanced version of `@Configuration` which is used to tell spring boot that this class is a source of bean definitions.	
 	
 	2. `@EnableAutoConfiguration`
 
