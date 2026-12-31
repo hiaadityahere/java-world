@@ -106,7 +106,7 @@
 	- We can create separate profiles with meaningful names by creating configuration files like `application-dev.properties`, `application-qa.properties`, `application-test.properties`, and `application-prod.properties`.
 	- We can active the required profile by three-ways:
 	1. **using `application.properties`:** `spring.profile.active=dev`
-	2. **using cmd-line argument:** `java -jar app.jar --spring.profiles.active=prod`
+	2. **using cmd-line argument:** `java -jar app.jar --spring.profile.active=prod`
 	3. **using environment variable :** `SPRING_PROFILES_ACTIVE=dev`
 
 14. 
