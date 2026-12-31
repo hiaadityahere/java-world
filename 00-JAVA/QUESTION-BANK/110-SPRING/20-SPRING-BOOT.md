@@ -104,6 +104,8 @@
 13. What is Spring Profile?
 	- A **Spring Profile** is a feature of Spring Boot that helps us to define and manage environment-specific configurations for different environments such as development, testing, and production.
 	- We can create separate profiles with meaningful names by creating configuration files like `application-dev.properties`, `application-qa.properties`, `application-test.properties`, and `application-prod.properties`.
-	- We can active
+	- We can active the required profile by three-ways:
+	1. In `application.properties` - spring.profile.active=dev
+	2. 
 
 14. 
