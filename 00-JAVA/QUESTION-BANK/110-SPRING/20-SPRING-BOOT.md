@@ -103,6 +103,6 @@
 
 13. What is Spring Profile?
 
-	
+	A **Spring Profile** is a feature of Spring Boot that helps us to define and manage environment-specific configurations for different environments such as development, testing, and production.
 
 14. 
