@@ -36,4 +36,6 @@
 
 	This annotation is a combination of `@Configuration`, `@EnableAutoConfiguration`and `@ComponentScan`.
 
+	1. `@SpringBootConfiguration`
+	2. 
 10. 
