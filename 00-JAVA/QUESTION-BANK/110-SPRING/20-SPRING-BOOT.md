@@ -18,12 +18,19 @@
 	**Example:** `@SpringBootApplication` scans for Spring components (such as `@Component`, `@Service`, and `@Repository`) in the package where the main application class is located and its subpackages. Whenever required, We can override this default setting using `scanBasePackages`.
 
 4. What is the difference between Spring Framework and Spring Boot?
+
 | #   | Spring Framework                                                                                                                                                                                                      | Spring Boot                                                                                |
 | --- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
 | 1   | Spring Framework is open source, light weight and flexible **Enterprise Web Application Development** framework which will help us to develop an application.                                                         | Spring Boot is an open source framework which is built on top of the Spring Framework.     |
 | 2   | In Spring F/W, we spend a lot of time on repetitive setup and configure tasks such as- adding dependencies in pom.xml, creating the project structure, configuring the server, component scanning, Bean Creation etc. | Spring Boot automates these setup, configuration, and deployment tasks.                    |
 | 3   | Since Spring F/W is flexible and flexibility brings a lot of customization which beginners may find it hard to set up.                                                                                                | Since Spring Boot simplifies initial setup which automatically becomes beginner -friendly. |
 
+5. **What is Spring Boot Actuator?**
 
+	Actuator is a powerful module which helps to monitor, manage and maintain applications. It collects and exposes application-related information, such as application health, memory usage, CPU utilization and other metrics through various endpoints.
 
-5. 
+6. **What is the default embedded server in Spring Boot, and how can you change it?**
+
+	
+
+7. 
