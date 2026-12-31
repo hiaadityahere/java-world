@@ -45,4 +45,13 @@
 
 	**Example 3:** If we include a DB dependency and provide database connection details in `application.properties` then Spring Boot automatically create a Data Source.
 
-8. 
+8. What is Spring Boot Starters?
+
+	Spring Boot Starters are predefined dependency packages which groups commonly required libraries for a particular functionality. So instead of adding multiple dependencies individually and worrying about their compatible versions, developers can simply add the appropriate starter dependency.
+
+	**Advantage:**
+	- Avoid version conflict
+	- Speed up development
+
+9. What are some types of Starters in Spring Boot?
+10. 
