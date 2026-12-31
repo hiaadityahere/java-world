@@ -105,8 +105,8 @@
 	- A **Spring Profile** is a feature of Spring Boot that helps us to define and manage environment-specific configurations for different environments such as development, testing, and production.
 	- We can create separate profiles with meaningful names by creating configuration files like `application-dev.properties`, `application-qa.properties`, `application-test.properties`, and `application-prod.properties`.
 	- We can active the required profile by three-ways:
-	1. **using `application.properties`: ** spring.profile.active=dev
+	1. **using `application.properties`:** `spring.profile.active=dev`
 	2. **using cmd-line argument:** `java -jar app.jar --spring.profiles.active=prod`
-	3. using environment variable : `SPRING_PROFILES_ACTIVE=dev`
+	3. **using environment variable :** `SPRING_PROFILES_ACTIVE=dev`
 
 14. 
