@@ -77,4 +77,26 @@
 	3. `@ComponentScan`
 
 		`@ComponentScan` is used to tell spring boot that scan the mentioned package and its subpackages for the class which is annotated with `@Component`, `@Service`, `@Repository`, `@Controller` etc. and register their objects as a bean.
-11. 
+11. **How can we disable a specific auto-configuration class in Spring Boot?**
+
+	We can exclude specific auto-configuration classes from being loaded by Spring Boot using the `exclude` attribute of the `@SpringBootApplication` annotation.
+
+	Example:
+	```java
+	@SpringBootApplication(
+	    exclude = {SecurityAutoConfiguration.class}
+	)
+	public class DemoApplication {
+	
+	    public static void main(String[] args) {
+	        SpringApplication.run(DemoApplication.class, args);
+	    }
+	}
+	```
+
+12. **Why would you disable a specific auto-configuration class in Spring Boot?**
+
+	There can be multiple reasons:
+	1. 
+
+13. 
