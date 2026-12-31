@@ -23,8 +23,26 @@
               "icon": "lucide-file",
               "title": "30-REST-API"
             }
+          },
+          {
+            "id": "bc7d5303e077f4b4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/30-REST.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "30-REST"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -202,11 +220,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "162c6e1b95f4d414",
+  "active": "bc7d5303e077f4b4",
   "lastOpenFiles": [
-    "00-JAVA/QUESTION-BANK/110-SPRING/20-SPRING-BOOT.md",
-    "00-JAVA/QUESTION-BANK/110-SPRING/30-REST-API.md",
     "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/20-STATEFUL-STATELESS.md",
+    "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/30-REST.md",
+    "00-JAVA/QUESTION-BANK/110-SPRING/30-REST-API.md",
+    "00-JAVA/QUESTION-BANK/110-SPRING/20-SPRING-BOOT.md",
     "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/00-INTRODUCTION.md",
     "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/10-STATEFUL-STATELESS.md",
     "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/images/spring-boot-profile.png",
@@ -248,7 +267,6 @@
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/60-POLYMORPHISM-OVERVIEW.md",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/50-CONCLUSION.md",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/40-OVERRIDING-WITH-RESPECT-TO-VARIABLES.md",
-    "00-JAVA/10-CORE-JAVA/06-OVERRIDING/30-OVERRIDING-WITH-RESPECT-TO-VAR-ARGS-METHOD.md",
-    "00-JAVA/10-CORE-JAVA/06-OVERRIDING/20-OVERRIDING-WITH-RESPECT-TO-STATIC-METHOD.md"
+    "00-JAVA/10-CORE-JAVA/06-OVERRIDING/30-OVERRIDING-WITH-RESPECT-TO-VAR-ARGS-METHOD.md"
   ]
 }
