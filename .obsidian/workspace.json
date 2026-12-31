@@ -13,15 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-JAVA/QUESTION-BANK/120-KAFKA.md",
-                "mode": "source",
+                "file": "00-JAVA/QUESTION-BANK/100-ANNOTATIONS.md",
+                "mode": "preview",
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "120-KAFKA"
+              "title": "100-ANNOTATIONS"
             }
           }
         ]
@@ -86,7 +86,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 335.1000061035156
+    "width": 335.1000061035156,
+    "collapsed": true
   },
   "right": {
     "id": "da37fefebc188a99",
