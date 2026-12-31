@@ -55,9 +55,9 @@
 
 9. What are some types of Starters in Spring Boot?
 
-	1. For Web and API Development, Spring Boot has **spring-boot-starter-web**.
-	2. Database Access
-	3. Security
+	1. For **Web and API Development**, Spring Boot has **spring-boot-starter-web**.
+	2. For **Database Access**, Spring Boot has **spring-boot-starter-data-jpa**, **spring-boot-starter-jdbc**, **spring-boot-starter-data-mongodb** etc.
+	3. For **Security**, Spring Boot has **spring-boot-starter-security**.
 	4. Templating / View Engines
 	5. Testing
 
