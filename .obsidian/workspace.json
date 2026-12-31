@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "375c3b9d9ff6933e",
+        "id": "8a0d52bd111d4e15",
         "type": "tabs",
         "children": [
           {
-            "id": "6a0876c81e06ecdf",
+            "id": "162c6e1b95f4d414",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-JAVA/QUESTION-BANK/100-ANNOTATIONS.md",
+                "file": "00-JAVA/QUESTION-BANK/110-SPRING/20-SPRING-BOOT.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "100-ANNOTATIONS"
+              "title": "20-SPRING-BOOT"
             }
           }
         ]
@@ -202,8 +202,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6a0876c81e06ecdf",
+  "active": "162c6e1b95f4d414",
   "lastOpenFiles": [
+    "00-JAVA/QUESTION-BANK/110-SPRING/10-SPRING-WEB-MVC.md",
+    "00-JAVA/QUESTION-BANK/110-SPRING/20-SPRING-BOOT.md",
+    "00-JAVA/QUESTION-BANK/100-ANNOTATIONS.md",
     "00-JAVA/QUESTION-BANK/120-KAFKA.md",
     "00-JAVA/QUESTION-BANK/40-OOP-CONCEPT.md",
     "00-JAVA/QUESTION-BANK/00-CORE-JAVA.md",
@@ -246,9 +249,6 @@
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/10-RULES-OF-OVERRIDING.md",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/00.md",
     "00-JAVA/10-CORE-JAVA/OVERRIDING/50-CONCLUSION.md",
-    "00-JAVA/10-CORE-JAVA/OVERRIDING/40-OVERRIDING-WITH-RESPECT-TO-VARIABLES.md",
-    "00-JAVA/10-CORE-JAVA/OVERRIDING/30-OVERRIDING-WITH-RESPECT-TO-VAR-ARGS-METHOD.md",
-    "00-JAVA/10-CORE-JAVA/OVERRIDING/20-OVERRIDING-WITH-RESPECT-TO-STATIC-METHOD.md",
-    "00-JAVA/10-CORE-JAVA/OVERRIDING/10-RULES-OF-OVERRIDING.md"
+    "00-JAVA/10-CORE-JAVA/OVERRIDING/40-OVERRIDING-WITH-RESPECT-TO-VARIABLES.md"
   ]
 }
