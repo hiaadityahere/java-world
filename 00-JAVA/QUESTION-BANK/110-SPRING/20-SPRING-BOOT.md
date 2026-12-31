@@ -41,7 +41,7 @@
 
 	**Example 1:** Just add the right starter dependency and Spring Boot does the rest.
 
-	**Example 2:** Spring Boot automatically scans components from the package which contains main class and it scans its subpackages also without any manual intervention.
+	**Example 2:** `@SpringBootApplication` scans for Spring components (such as `@Component`, `@Service`, and `@Repository`) in the package where the main application class is located and its subpackages. Whenever required, We can override this default setting using `scanBasePackages`.
 
 	**Example 3:** If we include a DB dependency and provide database connection details in `application.properties` then Spring Boot automatically create a Data Source.
 
