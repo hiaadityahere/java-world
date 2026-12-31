@@ -31,6 +31,18 @@
 
 6. **What is the default embedded server in Spring Boot, and how can you change it?**
 
-	
+	In Spring Boot, the default embedded server is Apache Tomcat which is included automatically when we add `spring-boot-starter-web`. 
 
-7. 
+	We can change the embedded server by excluding the Tomcat dependency using the `exclusions` tag in `pom.xml` and adding the dependency of another embedded server, such as Jetty or Undertow.
+
+7. What is Convention over Configuration?
+
+	Convention over configuration is one of the central concepts of Spring Boot which provides sensible default conventions so that developers don't have to configure everything manually. What developers can is - to provide only those configuration which they want to override the defaults.
+
+	**Example 1:** Just add the right starter dependency and Spring Boot does the rest.
+
+	**Example 2:** Spring Boot automatically scans components from the package which contains main class and it scans its subpackages also without any manual intervention.
+
+	**Example 3:** If we include a DB dependency and provide database connection details in `application.properties` then Spring Boot automatically create a Data Source.
+
+8. 
