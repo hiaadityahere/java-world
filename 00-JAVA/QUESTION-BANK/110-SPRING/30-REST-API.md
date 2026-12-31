@@ -16,7 +16,7 @@
 	- For example, my application server, which is developed using Java, wants to communicate with the SBI server, which is developed using `.NET`.
 	- Since the both applications use different technologies, we can use REST architectural principles to design APIs which allow them to communicate over HTTP.
 
-	REST stands for Representational State Transfer.
+		REST stands for Representational State Transfer.
 
 	- **Representational** means data represents in a form of JSON, Avro or XML which does not depend on any technology.
 	- **State** means current situation of data
