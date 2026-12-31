@@ -101,4 +101,8 @@
 	2. When the default auto-configuration conflicts with our custom configuration.
 	3. When we want to configure a particular component manually instead of relying on Spring Boot's default configuration.
 
-13. 
+13. What is Spring Profile?
+
+	
+
+14. 
