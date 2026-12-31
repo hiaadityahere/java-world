@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/00-INTRODUCTION.md",
+                "file": "00-JAVA/QUESTION-BANK/110-SPRING/30-REST-API.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "00-INTRODUCTION"
+              "title": "30-REST-API"
             }
           }
         ]
@@ -203,9 +203,11 @@
   },
   "active": "162c6e1b95f4d414",
   "lastOpenFiles": [
-    "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/10-STATEFUL-STATELESS.md",
-    "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/00-INTRODUCTION.md",
     "00-JAVA/QUESTION-BANK/110-SPRING/20-SPRING-BOOT.md",
+    "00-JAVA/QUESTION-BANK/110-SPRING/30-REST-API.md",
+    "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/20-STATEFUL-STATELESS.md",
+    "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/00-INTRODUCTION.md",
+    "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/10-STATEFUL-STATELESS.md",
     "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/images/spring-boot-profile.png",
     "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/images/hibernate-jpa1.png",
     "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/images/stateless_vs_stateful.png",
@@ -246,8 +248,6 @@
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/50-CONCLUSION.md",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/40-OVERRIDING-WITH-RESPECT-TO-VARIABLES.md",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/30-OVERRIDING-WITH-RESPECT-TO-VAR-ARGS-METHOD.md",
-    "00-JAVA/10-CORE-JAVA/06-OVERRIDING/20-OVERRIDING-WITH-RESPECT-TO-STATIC-METHOD.md",
-    "00-JAVA/10-CORE-JAVA/06-OVERRIDING/10-RULES-OF-OVERRIDING.md",
-    "00-JAVA/10-CORE-JAVA/06-OVERRIDING/00.md"
+    "00-JAVA/10-CORE-JAVA/06-OVERRIDING/20-OVERRIDING-WITH-RESPECT-TO-STATIC-METHOD.md"
   ]
 }
