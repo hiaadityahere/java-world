@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-JAVA/20-ADVANCED-JAVA/50-SPRING/00-SPRING-CORE/60-BEAN-SCOPE/00-INTRODUCTION-TO-BEAN-SCOPE.md",
+                "file": "00-JAVA/20-ADVANCED-JAVA/50-SPRING/00-SPRING-CORE/60-BEAN-SCOPE.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "00-INTRODUCTION-TO-BEAN-SCOPE"
+              "title": "60-BEAN-SCOPE"
             }
           }
         ]
@@ -203,6 +203,9 @@
   },
   "active": "584e8a0e22d16efc",
   "lastOpenFiles": [
+    "00-JAVA/20-ADVANCED-JAVA/50-SPRING/00-SPRING-CORE/50-PRIMARY-AND-QUALIFIER.md",
+    "00-JAVA/20-ADVANCED-JAVA/50-SPRING/00-SPRING-CORE/40-DEPENDENCY-INJECTION.md",
+    "00-JAVA/20-ADVANCED-JAVA/50-SPRING/00-SPRING-CORE/60-BEAN-SCOPE/00-INTRODUCTION-TO-BEAN-SCOPE.md",
     "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/30-REST.md",
     "00-JAVA/QUESTION-BANK/110-SPRING/20-SPRING-BOOT.md",
     "00-JAVA/QUESTION-BANK/110-SPRING/30-REST-API.md",
@@ -245,9 +248,6 @@
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/private-methods-not-overridden.drawio",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/overriding-rules-for-exceptions.drawio",
     "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/overriding-abstract-and-non-abstract.drawio",
-    "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/modifiers-no-restriction.drawio",
-    "00-JAVA/10-CORE-JAVA/06-OVERRIDING/60-POLYMORPHISM-OVERVIEW.md",
-    "00-JAVA/10-CORE-JAVA/06-OVERRIDING/50-CONCLUSION.md",
-    "00-JAVA/10-CORE-JAVA/06-OVERRIDING/40-OVERRIDING-WITH-RESPECT-TO-VARIABLES.md"
+    "00-JAVA/10-CORE-JAVA/06-OVERRIDING/images/modifiers-no-restriction.drawio"
   ]
 }
