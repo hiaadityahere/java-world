@@ -6,3 +6,5 @@ Since the both applications use different technologies, we can use REST architec
 
 The data exchanged between these systems is generally represented using formats such as JSON or XML.
 
+REST - Representational State Transfer.
+

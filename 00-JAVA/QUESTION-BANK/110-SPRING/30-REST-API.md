@@ -10,4 +10,8 @@
 
 	**Example:** Session-based authentication using `HttpSession`.
 
-3. 
+3. What is REST?
+
+	
+
+4. 
