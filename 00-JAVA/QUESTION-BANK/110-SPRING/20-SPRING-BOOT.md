@@ -58,7 +58,23 @@
 	1. For **Web and API Development**, Spring Boot has **spring-boot-starter-web**.
 	2. For **Database Access**, Spring Boot has **spring-boot-starter-data-jpa**, **spring-boot-starter-jdbc**, **spring-boot-starter-data-mongodb** etc.
 	3. For **Security**, Spring Boot has **spring-boot-starter-security**.
-	4. Templating / View Engines
-	5. Testing
+	4. For **Templating / View Engines**, Spring Boot has **spring-boot-starter-thymeleaf**
+	5. For **Testing**, Spring Boot has **spring-boot-starter-test**.
 
-10. 
+10. What is `@SpringBootApplication`?
+
+- `@SpringBootApplication` is a meta-annotation which is applied on the main class of a spring Boot application. 
+- This annotation is a combination of `@SpringBootConfiguration`, `@EnableAutoConfiguration`and `@ComponentScan`.
+1. `@SpringBootConfiguration`
+
+	`@SpringBootConfiguration` annotation is an advanced version of `@Configuration` which is used to tell spring boot that this class is a source of bean definitions.
+
+2. `@EnableAutoConfiguration`
+
+	`@EnableAutoConfiguration` annotation is used to tell spring boot to automatically configures our application based on the dependencies available in the classpath.
+
+3. `@ComponentScan`
+
+	`@ComponentScan` is used to tell spring boot that scan the mentioned package and its subpackages for the class which is annotated with `@Component`, `@Service`, `@Repository`, `@Controller` etc. and register their objects as a bean.	
+
+4. 
