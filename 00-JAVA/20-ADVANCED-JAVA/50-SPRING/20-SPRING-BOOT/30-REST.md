@@ -8,3 +8,7 @@ The data exchanged between these systems is generally represented using formats 
 
 REST - Representational State Transfer.
 
+- **Representational** means data represents in a form of JSON, Avro or XML which does not depend on any technology.
+- **State** means current situation of data
+- **Transfer** means exchanging data between two independent systems (client to server, server to server, producer to consumer).
+
