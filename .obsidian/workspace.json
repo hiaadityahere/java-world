@@ -23,8 +23,26 @@
               "icon": "lucide-file",
               "title": "30-REST-API"
             }
+          },
+          {
+            "id": "72f4fcdbcc50f2da",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00-JAVA/QUESTION-BANK/100-ANNOTATIONS.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "100-ANNOTATIONS"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -202,10 +220,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "584e8a0e22d16efc",
+  "active": "72f4fcdbcc50f2da",
   "lastOpenFiles": [
-    "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/30-REST.md",
     "00-JAVA/QUESTION-BANK/110-SPRING/30-REST-API.md",
+    "00-JAVA/20-ADVANCED-JAVA/50-SPRING/20-SPRING-BOOT/30-REST.md",
     "00-JAVA/20-ADVANCED-JAVA/50-SPRING/10-SPRING-WEB-MVC/10-FRONT-CONTROLLER.md",
     "00-JAVA/20-ADVANCED-JAVA/50-SPRING/10-SPRING-WEB-MVC/00-SPRING-MVC-FRAMEWORK.md",
     "00-JAVA/20-ADVANCED-JAVA/50-SPRING/00-SPRING-CORE/30-SPRING-MANAGED-BEANS.md",
