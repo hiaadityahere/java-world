@@ -60,4 +60,9 @@
 	- It is a combination of `@Controller` and `@ResponseBody`.
 	- It is commonly used to develop RESTful web services and REST APIs.
 
-12. <mark>`@RequestMappingr</mark>
+12. <mark>@RequestMapping</mark>
+
+	- `@RequestMapping` is a class-level or method-level annotation which is used to tell Spring MVC to map incoming HTTP requests to the corresponding controller class or handler method based on the specified URL path and HTTP request properties.
+	- It can be used to map requests based on HTTP methods such as GET, POST, PUT, DELETE, etc.
+
+13. 
