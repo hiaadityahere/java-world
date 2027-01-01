@@ -60,4 +60,4 @@
 	- It is a combination of `@Controller` and `@ResponseBody`.
 	- It is commonly used to develop RESTful web services and REST APIs.
 
-12. 
+12. <mark>`@RequestMappingr</mark>
