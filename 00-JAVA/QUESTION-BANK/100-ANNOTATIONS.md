@@ -47,10 +47,17 @@
 	3. `@ComponentScan`
 
 		`@ComponentScan` is used to tell spring boot that scan the mentioned package and its subpackages for the class which is annotated with `@Component`, `@Service`, `@Repository`, `@Controller` etc. and register their objects as a bean.	
+
 10. <mark>@RequestBody</mark>
 
 	- `@RequestBody` is a parameter-level annotation which is used to tell Spring MVC to read the HTTP request body and convert the incoming data (usually JSON or XML) into a Java object using an `HttpMessageConverter`.
 	- It is commonly used in REST APIs for creating and updating resources.
 	- Example: Receiving employee registration details such as name, email, department, and salary in JSON format.
 
-11. 
+11. <mark>@RestController</mark>
+
+	- `@RestController` is a class-level annotation which is used to tell Spring MVC that this class will handle HTTP requests and return the response directly as data (in JSON or XML) instead of resolving a view.
+	- It is a combination of `@Controller` and `@ResponseBody`.
+	- It is commonly used to develop RESTful web services and REST APIs.
+
+12. 
